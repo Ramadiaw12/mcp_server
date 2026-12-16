@@ -13,7 +13,9 @@
     "format": "PNG",
     "sha256": "a8fc2db207f9f70ad66980a4e2d75e921d108d14ce62b62fab8d608985d51dec",
     "status": "selected",
-    "description": null
+    "description": "Ce schéma technique identifie les composants d'un appareil photocopieur ou multi-fonction via des numéros allant de 1 à 14. Le numéro 1 désigne le couvercle du scanner sur la partie supérieure, au-dessus des pièces internes (2 à 6). À gauche, on distingue les chariots d'alimentation papier (10, 11, 12) et un panneau latéral (13), ainsi qu'une poignée (14). À droite, trois unités de stockage ou sortie sont marquées par les numéros 7, 8 et 9. Des roues de déplacement apparaissent au bas de l'appareil (près de 10). Cette vue permet la localisation visuelle des modules principaux avant maintenance.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_23_image_1.png",
