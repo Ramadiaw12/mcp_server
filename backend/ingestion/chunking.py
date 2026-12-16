@@ -110,7 +110,7 @@ def format_table(rows: list) -> str:
 
     return "\n".join(formatted_rows)
 
-
+# on définit une fonction pour créer un identifiant unique pour chaque chunk
 def make_chunk_id(
     document_name: str,
     page_number: int,
@@ -129,7 +129,7 @@ def make_chunk_id(
         raw.encode("utf-8")
     ).hexdigest()
 
-
+# on définit une fonction pour créer un chunk avec ses métadonnées
 def create_chunk(
     document_name: str,
     source_path: str,
@@ -159,7 +159,7 @@ def create_chunk(
         "metadata": metadata or {},
     }
 
-
+# on definit une fonction pour traiter une page et créer les chunks correspondants
 def process_page(page: dict) -> list[dict]:
     """Crée les chunks textuels, tabulaires et les références images."""
 

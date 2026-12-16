@@ -10,6 +10,7 @@ dependencies = [
     "langchain-ollama>=1.2.0",
     "langchain-openai>=1.8.6",
     "pgvector>=0.5.1",
+    "pillow>=13.0.0",
     "psycopg[binary]>=3.3.10",
     "pymupdf>=2.2",
     "python-dotenv>=1.2.4",
