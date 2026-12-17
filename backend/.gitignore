@@ -13,3 +13,4 @@ wheels/
 # Documents techniques privés - SAVIA
 /documents/manuals/
 /documents/extracted/
+/documents/processed/embeddings.jsonl
