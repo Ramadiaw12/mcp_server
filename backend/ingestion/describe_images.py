@@ -1,3 +1,4 @@
+# ce file est utilisé pour décrire les images candidates extraites des documents PDF à l'aide du modèle Qwen Vision.
 from pathlib import Path
 import argparse
 import base64

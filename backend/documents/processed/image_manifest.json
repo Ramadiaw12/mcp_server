@@ -31,7 +31,9 @@
     "format": "PNG",
     "sha256": "d45fe104b824f1c4d563898a697300eb3a815ae5baa00c1fa58d61138f2f86e6",
     "status": "selected",
-    "description": null
+    "description": "Vue technique d'une imprimante multifonction ou copieur.\nGauche : Boîtier ouvert montrant la base (1), un couvercle marqué (2, 3) avec les lettres A à D, et le mécanisme intérieur sous-jacent (4, 5, 6). Le numéro 7 pointe vers l'entrée du papier.\nDroite : Couvercle du scan plat relevé (9) et agrandissement des rouleaux intérieurs (8). Les composants sont numérotés de 1 à 7 sur le schéma principal.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_25_image_1.png",
@@ -47,7 +49,9 @@
     "format": "PNG",
     "sha256": "ea16db209e8d9995c2396dab68e69d58d261e6c45b569eb5a298247be594c602",
     "status": "selected",
-    "description": null
+    "description": "Cette image est un schéma technique de démontage d'une photocopieuse ou machine à imprimer grand format. Le bas-deverre est ouvert, exposant la structure interne. Les numéros repèrent : 1 et 2 l'unité de chargement du papier ; 6 le tiroir de sortie avec son support de fixation 7. À droite, les composants 3, 4 et 5 forment la structure du plateau de travail. En haut à gauche, un détail agrandi (8, 9) illustre le panneau d'affichage et les contrôles. La vue coupe l'équipement pour visualiser les axes et mécanismes sous le châssis.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_26_image_1.png",
@@ -63,7 +67,9 @@
     "format": "PNG",
     "sha256": "daf6135abdb947b0af7ecdabd7344dc564cc271b5dd8834be49180c3be78474e",
     "status": "selected",
-    "description": null
+    "description": "Ceci est un schéma technique d'une machine multifonction de photocopie (partiellement visible le logo « R.R »). Le 1 désigne un grand panneau latéral, tandis que le 2 indique la section inférieure. Une roue de transport est identifiée au 3 et l'élément 5 représente le boîtier supérieur. Au niveau du 4, on observe une ventouse d'extraction et une prise connectée par un câble noir. Un encadré détaillé à gauche illustre trois ports de connexion situés sur un panneau vertical (6, 7 et 8).",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_27_image_1.png",
@@ -79,7 +85,9 @@
     "format": "PNG",
     "sha256": "f0767296dd59571468c58359a990ec2c4cb83cdd461c311a8c72e72e350d56f8",
     "status": "selected",
-    "description": null
+    "description": "L'image présente l'interface d'un terminal tactile ou d'une machine POS sur un boîtier gris foncé, affichant une grille de logiciels colorés. Le numéro 1 identifie un symbole de réseau sans fil en bas à droite. Sur le côté droit, le numéro 2 pointe vers la colonne de boutons contenant le bouton d'alimentation (4) et l'icône maison (3). En haut à droite, les numéros 6 et 7 soulignent des icônes de navigation globales et de retour. Une longue barre lumineuse (5) s'étend horizontalement sur le bas de l'appareil, identifiant une zone tactile ou un rail de défilement.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_29_image_2.png",
@@ -95,7 +103,9 @@
     "format": "PNG",
     "sha256": "76812c7282c5d2ca8d700d8404be4fce0a5f961e657f387e0df27adcdb6f99b5",
     "status": "selected",
-    "description": null
+    "description": "L'image présente un schéma d'un équipement multifonction (copieur/photocopieuse) complexe composé de plusieurs unités empilées.\n\n- **1** : Entrée principale de papier située en bas à gauche.\n- **2** : Tiroir de sortie de papier déployé sur la gauche.\n- **5** : Pile de trois boîtiers ou rouleaux de papier empilés verticalement sur le côté droit.\n- **6** : Compartiment d'accès ou tiroir technique situé en bas avant, sous l'unité principale.\n- **Encart 4** : Deux composants internes visibles isolément (3 semble être un petit boîtier, 4 une unité avec connecteur) montrant leur interface cable.\n\nAucun texte explicatif n'est lisiblement décryptable à l'exception des numéros d'identification.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_30_image_1.png",
@@ -111,7 +121,9 @@
     "format": "PNG",
     "sha256": "f57000dcefc6535fc237fbf3459615ba19eb44a3c9ca267b3cfb558ebe66df41",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration technique représente l'aspect externe d'une imprimante multifonction. Une vue agrandie (pièce 4) détaille un composant isolé, potentiellement une cassette ou unité de développement. Sur la face droite, les numéros 1 à 3 désignent des tiroirs ou portes d'accès. Les lignes 5 et 6 pointent vers des porte-disques situés sur la face gauche. L'image sert uniquement à identifier visuellement les composants mécaniques externes sans fournir de procédure de réparation.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_31_image_1.png",
@@ -127,7 +139,9 @@
     "format": "PNG",
     "sha256": "ec507c77c3d6c52c6fc5cdd769a34f44bd4e4f4b7e5af29422a6be9f380aee5f",
     "status": "selected",
-    "description": null
+    "description": "Voici une vue schématique d'un périphérique multifonction de format A3 ou supérieur. À gauche, le bloc principal comprend deux tiroirs papier identifiés par les références 10 et 11, ainsi qu'un panneau de contrôle numérique repéré à 12 au-dessus d'eux. En haut se trouve le capteur d'entrée du document (scanneur). À droite, une unité modulaire séparée est désignée aux numéros 1 à 7, montrant probablement des cassettes ou des modules de maintenance accessibles sur face avant et latérale (repère 9). Le tiroir de sortie papier est localisé à 8.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_32_image_1.png",
@@ -143,7 +157,9 @@
     "format": "PNG",
     "sha256": "6f526c38647439e100a3e44ab31f226683477fe885d0c873f79c9390ccf65c7a",
     "status": "selected",
-    "description": null
+    "description": "L'image montre un schéma d'une machine multifonction (photocopieuse) vue de l'intérieur avec panneaux retirés. Les numéros 1 à 9 pointent vers les composants : le haut (1, 2) indique le secteur scanner/trémie, et la partie centrale (5, 6) présente des mécanismes de capotage. À droite, les éléments (3, 4) correspondent à des modules éjecteurs, tandis que (7) est un plateau papier sortant. En bas (8), la structure avant du boîtier est visible, marquant la pointe par le numéro 9. Il s'agit d'un diagramme de démontage pour l'identification visuelle des pièces internes.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_33_image_1.png",
@@ -159,7 +175,9 @@
     "format": "PNG",
     "sha256": "8bcc624c6c010f3eeaa190b7a1251334ca2196894e7380497b7d46c9677551bd",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration représente une photocopieuse multifonction vue de face, avec les panneaux d'accès et l'unité de sortie ouverts. À gauche, plusieurs tiroirs pour le papier sont visibles en position fermée. La porte avant principale est ouverte (1), révélant l'ensemble du mécanisme d'impression interne (2) et la zone inférieure du carter (3). À droite, deux unités de collecte de papier sont déployées et inclinées vers l'extérieur. Les numéros 1, 2 et 3 indiquent des zones spécifiques du châssis et des composants internes, sans texte d'instruction visible sur le schéma.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_114_image_2.png",
@@ -175,7 +193,9 @@
     "format": "PNG",
     "sha256": "345454581912cc26a67bb7d5434cf394a8136320ccea7746ce73fc8e163bce3f",
     "status": "selected",
-    "description": null
+    "description": "L'image montre une photocopieuse multifonction vue de dessus avec la trappe d'accès ouverte vers le haut. On distingue clairement les bouches d'aération latérales et la structure du couvercle suspendue au-dessus du corps machine. Sur le plan de verre (platen), un graphique illustré avec une flèche bleue pointant à gauche indique un positionnement spécifique. En bas à droite se trouve le panneau de commande avec des touches tactiles et un écran discret. Des éléments structurels ou des piles de papier sont visibles aux extrémités inférieures. Aucun texte lisible n'est présent, seule l'illustration technique sur la vitre est identifiable.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_114_image_3.png",
@@ -191,7 +211,9 @@
     "format": "PNG",
     "sha256": "5e7be32629c424afd910c79b3ed7705993209413935960b212eafcec23a2e1a7",
     "status": "selected",
-    "description": null
+    "description": "L'image présente un copieur multifonction vu de dessus. On observe le capot supérieur et une unité centrale dotée d'un écran tactile et de deux interrupteurs noirs situés juste en dessous. En bas à gauche, la sortie de papier est ouverte. Un repère « R » figuré sur le capot. Trois flèches bleues convergent vers cette zone supérieure, ciblant cet élément central. L'ensemble repose sur des supports structurels apparents sous l'unité principale.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_181_image_1.png",
@@ -207,7 +229,9 @@
     "format": "PNG",
     "sha256": "9cbba5739589646ce1083aad582566983e9a7313b7e8d95e7672bfc99df107f7",
     "status": "selected",
-    "description": null
+    "description": "L'image présente une interface logicielle de gestion Xerox. La partie droite affiche un schéma d'une machine multifonction avec papier sortant. La partie gauche liste des paramètres configurables via des menus déroulants et icônes (document, couleur, scanner). En bas, une barre d'outils contient des boutons correspondants. Un encadré rectangulaire avec un point d'interrogation pointe vers un élément spécifique en bas de l'écran, indiquant une demande d'identification ou de fonction pour cette option.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_235_image_2.png",
@@ -223,7 +247,9 @@
     "format": "PNG",
     "sha256": "01d4804015b2e21aeb32804be62b78011cbc25b977232255ff6dbc4a8b9a8284",
     "status": "selected",
-    "description": null
+    "description": "Cette vue isométrique montre une imprimante multifonction. À droite, une pile de tiroirs à papier avec poignées est visible. À gauche, un gros boîtier rectangulaire et massif prend la place. Une large flèche bleue pointe vers l'avant du composant gauche, suggérant un mouvement d'ouverture ou de retrait. Des vis de fixation apparaissent sur les arêtes du boîtier gauche. L'ensemble est présenté sans texte explicatif ni schéma de câblage complexe.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_235_image_3.png",
@@ -239,7 +265,9 @@
     "format": "PNG",
     "sha256": "9090fbb951ab8b43555b309d0e3fcd14b04ff0dc9003013cde40b08c27c66745",
     "status": "selected",
-    "description": null
+    "description": "L'image présente des vues techniques d'un réfrigérateur-congélateur, illustrant l'accès à l'intérieur du compartiment principal. Le dessin détaille une structure latérale ouverte et un corps principal contenant un composant central vertical à ailettes (tuyau), fixé au fond. Des têtes de vis apparaissent sur le cadre supérieur, identifiées par des flèches bleues pointant vers le haut pour leur dégagement. Sur la gauche, une flèche courbe indique l'évacuation d'un panneau latéral vers l'arrière. Les relations spatiales montrent que ce composant central est intégré entre les structures porteuses, entouré par les éléments de fixation visibles au sommet des parois. Aucun texte ou numéro n'est lisiblement présent.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_236_image_1.png",
@@ -255,7 +283,9 @@
     "format": "PNG",
     "sha256": "36a7bd3cee563672da93cdbd52e1235a4d9764ccfb2f048266d6e5a95a5dc876",
     "status": "selected",
-    "description": null
+    "description": "Cette image illustre le montage d'un composant rectangulaire vertical dans une machine industrielle. Des flèches bleues guident l'insertion vers le bas. Une vue rapprochée détaille une face avant avec des orifices marqués « 10.8 », « 91'' » et « B6 », ainsi qu'un bouton de fixation circulaire. En contrebas, des supports courbes s'adaptent à des rainures identifiées « A4 » et « 10.8/B6 ». Le dessin montre également l'intégration du bloc dans un rail latéral. Des coches bleues confirment la validation de cette configuration d'installation.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_236_image_2.png",
@@ -271,7 +301,9 @@
     "format": "PNG",
     "sha256": "050a1ed7c3f10b4a999bbd0bae63e568ff7686756af2c4b4f90d104b7b7795b7",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration technique montre la manipulation d'un composant vertical, probablement un boîtier de filtre ou fourneau, identifié par la référence pièce A4 B097...\n- L'élément 1 correspond à un type de fixation visible en vignette du haut à gauche.\n- Le numéro 2 signale une flèche bleue indiquant la rotation et l'extraction du panneau vers l'avant.\n- La main (3) montre la position de prise pour manipuler le boîtier.\n- Une vue agrandie à droite détaille le mécanisme interne du composant A4.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_238_image_2.png",
@@ -287,7 +319,9 @@
     "format": "PNG",
     "sha256": "2b95a0057ae935a727da759d8d20c8047cd824ca3e9d8d6d1a2ef7dd3d2c6966",
     "status": "selected",
-    "description": null
+    "description": "Cette image illustre l'installation d'une unité de tiroir (probablement un scanner) avec son plateau partiellement extrait. Deux mécanismes métalliques à clips sont visibles sur le rail glissant interne. Le plan encadré du haut montre la fixation d'un composant bleu rectangulaire vers l'avant via ces clips. Le plan du bas détaille la manipulation d'un levier ou de gaine articulée, avec des flèches bleues indiquant son écartement. Les flèches principales pointent vers ces zones de verrouillage pour montrer comment installer les éléments dans le cadre extensible. Aucun texte lisible n'accompagne les schémas.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_238_image_3.png",
@@ -303,7 +337,9 @@
     "format": "PNG",
     "sha256": "317afdcc2e8d788f14ea2d1df9aa0b3e1e6a4395967961e68cadb73e8bdc7608",
     "status": "selected",
-    "description": null
+    "description": "L'image illustre la manipulation d'un composant rectangulaire gris foncé, vraisemblablement une plaque ou un panneau, maintenu par deux mains. À gauche, des flèches bleues indiquent des forces verticales et horizontales appliquées à la surface courbée du plateau. À droite, le schéma démontre un déplacement du coin supérieur droit ; une ligne pointillée suit cette section déplacée, tandis que d'autres flèches suggèrent une rotation ou un glissement latéral de l'ensemble. Aucun texte explicatif n'est visible, mais les indications graphiques démontrent des mouvements mécaniques sur ce dispositif rigide.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_239_image_4.png",
@@ -319,7 +355,9 @@
     "format": "PNG",
     "sha256": "38fecd79972e5055c47fa633489fffc882a25c5b6968b60266fc4ad8832fbdaa",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration schématique détaille la sortie de composants d'un appareil mécanique, vraisemblablement une imprimante ou un scanner. La vue principale montre un tiroir glissant dont l'extraction est guidée par des flèches bleues vers l'avant et latéralement. Les deux inserts agrandissent les étapes finales : en haut à droite, la levée d'un module rectangulaire électronique (avec circuit vert visible) ; en bas à droite, l'évacuation horizontale d'une pièce de connectique depuis un châssis métallique. Aucun texte n'est lisibile.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_241_image_1.png",
@@ -335,7 +373,9 @@
     "format": "PNG",
     "sha256": "7334abb7660b086d509a456a15fafcbffbcfcfdbf92428b5535191c7fed57d77",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration représente l'ouverture du carénage avant d'un appareil électroménager (probablement une machine à laver). Le panneau frontal est retiré vers la gauche, indiqué par une flèche bleue. À l'intérieur, on distingue les supports de moteur et le boîtier ventilateur. Plusieurs composants internes, possiblement des conduits ou connecteurs d'entrée/sortie, sont visibles dans le compartiment central. Aucune inscription ni repère numéroté n'est lisible sur cette vue technique. L'image précise uniquement la géométrie du châssis et la position relative de ces éléments internes.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_241_image_2.png",
@@ -351,7 +391,9 @@
     "format": "PNG",
     "sha256": "684e2c506e9bbd95a936015b7372848aaed0f251bcae1f9bb4a1632e25495b74",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration schématique dépeint un tiroir d'une machine ménagère, probablement un essoreur ou une baie avant. Des tiroirs partiellement ouverts exposent la structure interne métallique et les mécanismes de verrouillage. Deux encarts détaillent la manipulation : le supérieur montre le montage d'un loquet plastique rectangulaire sur sa prise, avec des flèches bleues indiquant une action vers l'arrière ; le inférieur illustre le positionnement d'un élément plastique à angle droit. Aucun texte n'est visible sur le document.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_241_image_3.png",
@@ -367,7 +409,9 @@
     "format": "PNG",
     "sha256": "3e3a20ae5d33a9e46ef09277f926eb6da6d1ec23ca6e984849bcac68a05e32b7",
     "status": "selected",
-    "description": null
+    "description": "Cette image illustre l'intérieur d'une unité de support, vraisemblablement un tiroir d'extension ou de documents. À gauche, le tiroir est partiellement retiré, exposant une structure métallique interne avec des blocs vert (probablement supports ou roulements). Une vue agrandie à droite zoome sur un mécanisme central : une pièce plate avec des rainures. Deux flèches bleues soulignent une action de manipulation : poussoir vers le bas et tirer vers le haut pour débloquer la structure. Aucune texte ni procédure explicite n'est visible, se limitant à la démonstration du mécanisme d'actionnement au sein de l'unité ouverte.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_241_image_4.png",
@@ -383,7 +427,9 @@
     "format": "PNG",
     "sha256": "c50f5969bf955fedd0e089f2ecee1a6e28170ea749991b1114ddf20da1426e5c",
     "status": "selected",
-    "description": null
+    "description": "L'image présente un schéma technique d'un boîtier de machine, vraisemblablement une imprimante multifonction. À gauche, une trappe est ouverte pour révéler l'intérieur du mécanisme. Une ligne guide le regard vers un composant spécifique. La vue agrandie à droite détaille deux pièces en plastique couleur turquoise disposées verticalement. Des flèches bleues indiquent une action de pression descendante sur ces éléments. Des repères dimensionnels (\"13\"\", \"14\"\") et des codes (ex: \"8K\", \"65\") marquent les emplacements exacts dans l'assemblage.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_242_image_3.png",
@@ -399,7 +445,9 @@
     "format": "PNG",
     "sha256": "d28b757aaff8eacd6cb93ac273e048ffb4dcf340d6a601e5b3e4dd03b29bbca3",
     "status": "selected",
-    "description": null
+    "description": "L'image montre le bas et le côté droit d'un photocopieur multifonction. Une flèche bleue pointe vers l'extérieur, indiquant le retrait d'un panneau inférieur gris. Sur la face avant de ce panneau, un connecteur d'alimentation électrique est visible. Des roulettes sont présentes à la base pour faciliter le déplacement de l'appareil. Les tiroirs supérieurs superposés affichent des fentes rectangulaires horizontales. Aucun texte n'est lisiblement apparent sur les composants techniques.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_243_image_2.png",
@@ -415,7 +463,9 @@
     "format": "PNG",
     "sha256": "7b82c2be66eb36c2777b7926a90411326e96a55ff164e0c42a977a3eef67cb3b",
     "status": "selected",
-    "description": null
+    "description": "L'image schématise l'unité d'alimentation papier (chariot) d'une machine Xerox en position extraite du châssis. Un repère graphique « MAX » pointe vers un indicateur de remplissage maximal sur la façade du boîtier, servant de limite supérieure pour le chargement. Sur le plateau lui-même, une flèche bleue orientée vers l'avant-indique la direction ou la position des feuilles à l'intérieur du tiroir. Cette vue sert à illustrer la configuration correcte du support papier avant réinsertion.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_243_image_3.png",
@@ -431,7 +481,9 @@
     "format": "PNG",
     "sha256": "a90900ce2d6123762df15aa3afb5fe74b117eaff9f2b8e0e986af55489391e31",
     "status": "selected",
-    "description": null
+    "description": "Cette vue isométrique présente une imprimante ou un copieur multifonction. Le tiroir de papier est étendu vers le bas, montrant l'intérieur du plateau contenant une feuille blanche. Une flèche bleue pointe explicitement vers la face avant de ce tiroir déployé. Sur la partie supérieure de l'appareil, on distingue des panneaux latéraux avec des poignées et des mécanismes de verrouillage, ainsi que les pieds de stabilisation situés sur le côté gauche. Aucun texte n'est visible pour identifier les fonctions ou numéros de pièce. L'accent mis est clairement sur la position ouverte du tiroir papier.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_244_image_3.png",
@@ -447,7 +499,9 @@
     "format": "PNG",
     "sha256": "c979466e993970854bd6772ab9f28983c3b02957a9fe0b5365cd0575088e32fc",
     "status": "selected",
-    "description": null
+    "description": "Schéma technique illustrant l'extrémité inférieure d'une machine d'impression ou de photocopie verticale. Un composant horizontal à structure rigide et ridée s'étend vers la gauche. Deux flèches bleues soulignent des vecteurs de déplacement : une pointe vers le bas en avant, l'autre vers la gauche. L'arrière-plan révèle des guides verticaux et plusieurs tiroirs d'entrée papier empilés caractéristiques d'un appareil multifonction. Aucun texte n'est lisible sur la zone de manipulation.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_244_image_4.png",
@@ -463,7 +517,9 @@
     "format": "PNG",
     "sha256": "c0c1e0a87427cd6b3d3b6d9107632f8b2666af7df8f57ad0116bee1f9097acfc",
     "status": "selected",
-    "description": null
+    "description": "Cette image présente une vue schématique d'un composant mécaniciel, vraisemblablement la cassette papier ou l'unité d'alimentation d'une imprimante. Un panneau rigide s'étend horizontalement vers la gauche. La structure verticale à droite du dessin contient des ouvertures et de petits boutons rectangulaires. Deux flèches bleues indiquent une direction ou un mouvement : une vers le haut sur le bord du panneau, l'autre vers le bas-droite au niveau d'une articulation. L'illustration met en évidence les positions relatives et les interfaces de connexion entre la cassette et le boîtier principal. Aucun texte n'est visible.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_245_image_2.png",
@@ -479,7 +535,9 @@
     "format": "PNG",
     "sha256": "1ef201d44abda0a5d541b85f33aa9f0fa8e1f18512d41961e0d8aa3030e59c25",
     "status": "selected",
-    "description": null
+    "description": "L'image présente une vue schématique du bas d'un périphérique XEROX, type photocopieuse ou imprimante multifonction. Un tiroir de chargement de papier est entièrement ouvert vers la gauche. Au-dessus, un module rectangulaire s'avance vers l'utilisateur, portant l'inscription « XEROX ». Une flèche bleue large pointe vers la droite, indiquant le sens du flux (vers l'intérieur du corps de la machine). Le boîtier principal affiche des fentes de ventilation et des panneaux latéraux surmontés.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_245_image_3.png",
@@ -495,7 +553,9 @@
     "format": "PNG",
     "sha256": "bed81790b67aba6c6380f3e1347f89b8c3c899747343cb0fc116c229bb6cb92c",
     "status": "selected",
-    "description": null
+    "description": "L'image schématise l'intérieur d'un appareil multifonctionne, mettant en avant le tiroir de chargeur papier extrait. Une plaque rectangulaire est visible au centre, marquée par l'inscription « THERMOX ». Une flèche bleue indique une direction d'orientation ou de mouvement pour cet élément. L'appareil présente des structures de charnières et des aérations sur sa façade arrière. Ce dessin technique sert à identifier la position d'un capteur thermique associé au mécanisme de distribution du papier, sans proposer de diagnostic.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_245_image_4.png",
@@ -511,7 +571,9 @@
     "format": "PNG",
     "sha256": "d11651ea77f98253b6db5a097532c3ffaf6711c81b9ea808ef359c4fcdb5cff3",
     "status": "selected",
-    "description": null
+    "description": "Cette image schématique illustre une imprimante multifonction ou une photocopieuse. Un plateau de papier est étendu vers la gauche, contenant un document rectangulaire. Sur le côté droit du boîtier principal, deux flèches bleues dirigées vers l'intérieur pointent respectivement vers deux zones situées en regard des compartiments de stockage verticaux. Aucun texte n'est visible sur le dessin. La composition met en évidence la relation spatiale entre le mécanisme de livraison et les éléments de commande positionnés sur la façade avant de l'équipement.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_247_image_2.png",
@@ -527,7 +589,9 @@
     "format": "PNG",
     "sha256": "c2661a8fb5ca41d2613be2e983483c26022d4e1be09a728baaa0c1c728527f23",
     "status": "selected",
-    "description": null
+    "description": "L'illustration représente l'intérieur d'un appareil électroménager (réfrigérateur professionnel) avec une porte latérale retirée. À l'intérieur, une grande unité évaporatrice avec des serpins horizontaux est visible au centre. Un panneau indiquant \"MAX\" avec flèches directionnelles se situe au-dessus de cet élément. Deux flèches bleues illustrent le mouvement d'opération : une courbe suggère l'ouverture de la porte vers la gauche, tandis que la seconde indique un déplacement descendant vers le bas pour installer ou retirer le composant central.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_247_image_3.png",
@@ -543,7 +607,9 @@
     "format": "PNG",
     "sha256": "2d6ee174d7b6c444e0484cf5712a8e69d8c4c828084c5c5ed5fe93322506cf17",
     "status": "selected",
-    "description": null
+    "description": "Cette image présente une vue en perspective d'un composant métallique, vraisemblablement une unité de condensation ou de refroidissement, intégré au bas d'une machine. À l'intérieur du carter principal, une grille de pales radiateurs à encoches horizontales est visible. Sur la gauche, un panneau haché ouvert pointe vers l'ouverture par une flèche bleue. Sur le côté droit, la façade du carter est désignée par une flèche bleue large. Des portions de machines similaires sont visibles empilées au-dessus, mais aucun texte ni bouton spécifique n'est identifiable sur ce détail.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_249_image_3.png",
@@ -559,7 +625,9 @@
     "format": "PNG",
     "sha256": "f1cb8e6210aadecad291b6a48e12613b28e3c694c5f70c07ba1b415d2934332f",
     "status": "selected",
-    "description": null
+    "description": "L'image présente une vue schématique d'une unité mécanique, vraisemblablement un scanner intégré à une imprimante multifonction. Une grande flèche bleue orientée vers l'intérieur indique le mouvement nécessaire pour ouvrir ou accéder un panneau rectangulaire gris central. Ce composant est encadré par des structures mécaniques et des guides. Le schéma, dépourvu de texte, illustre visuellement une étape d'ouverture du capot du scanneur sans indiquer de procédure verbale.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_249_image_4.png",
@@ -575,7 +643,9 @@
     "format": "PNG",
     "sha256": "424d4ba41997a19fbbd81326b05ec3a6495a14c733fbc179ae2ee22eb1a52472",
     "status": "selected",
-    "description": null
+    "description": "L'image montre une vue en perspective de deux plaques grises empilées verticalement, formant un bloc rectangulaire. Deux mains sont positionnées sur les côtés extérieurs du bloc : la main gauche presse le côté gauche, la main droite le côté droit, appliquant une pression vers l'arrière (indiquée par une flèche bleue massive pointant vers le bas). Des lignes pointillées grises délimitent les bords des plaques. Les coudes sont repliés à 90 degrés sur un support non visible. Aucun texte de label ou numéro de pièce n'est lisible, ni bouton, ni connecteur distinct identifiable. L'opération semble consister à forcer le verrouillage ou l'assemblage du bloc empilé.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_250_image_2.png",
@@ -591,7 +661,9 @@
     "format": "PNG",
     "sha256": "7c76adc3439002e1292b6fa7451243b5f2940427966d9fbef6f21cf3eb4a3233",
     "status": "selected",
-    "description": null
+    "description": "Cette image représente une vue schématique de l'intérieur d'un appareil d'impression ou multifonction. Un plateau extensible à rails est déployé vers la gauche. Une unité interne, possiblement un mécanisme de prise papier, est située au centre droit du compartiment principal. Trois flèches bleues indiquent des actions mécaniques : deux ciblent un levier ou crochet de verrouillage adjacent au plateau, tandis que la troisième pointe vers le plateau lui-même. La vue met en évidence les relations spatiales entre ces composants mobiles et la structure principale. Aucun texte explicatif n'est visible sur ce détail technique isolé.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_250_image_3.png",
@@ -607,7 +679,9 @@
     "format": "PNG",
     "sha256": "b800be41f6da944f18f94facab7990d810e15326e32fbc87a6e11280ce81f74c",
     "status": "selected",
-    "description": null
+    "description": "Cette image illustre l'intérieur d'une machine à impression ou photocopieuse. Au centre, un boîtier métallique rectangulaire est mis en évidence par trois flèches bleues suggérant son retrait. À gauche, une structure de caddie à nervures s'étend horizontalement. En arrière-plan, des panneaux verticaux avec fentes aération sont visibles. Aucun texte ne figure sur le schéma. Le diagramme démontre la position d'un composant amovible, probablement un cassette toner ou un accessoire, dans le compartiment central de l'appareil.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_251_image_2.png",
@@ -623,7 +697,9 @@
     "format": "PNG",
     "sha256": "e6081b72dcb3179ebb07ec23e150696146ffcb968c03099eb77c57a6d49b6656",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration représente l'intérieur d'un lecteur optique (type CD/DVD/Blu-ray), probablement dans le contexte d'un ordinateur portable ou d'un modèle externe. Le châssis expose l'assemblage moteur central, les rails de guidage latéraux à gauche et le mécanisme de rotation du plateau. Une flèche bleue large sur la face avant indique la direction du mouvement (éjection/traction) via une ouverture ou une poignée intégrée. Aucun texte ni repère numérique n'est lisible sur les composants visibles.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_251_image_3.png",
@@ -639,7 +715,9 @@
     "format": "PNG",
     "sha256": "597afdcac8c21a9e8cbd25fadb7191abc45133ba960d55a4a5c8dff064796f0e",
     "status": "selected",
-    "description": null
+    "description": "Il s'agit d'un schéma technique d'un système de glissière mécanique, probablement pour un tiroir d'appareil ménager. La vue principale illustre deux blocs reliés par une charnière pivotante sur un rail central, avec une indication \"MAX\" encadrée de flèches vers l'intérieur et l'extérieur. Deux encarts détaillent des actions manuelles : l'un en haut à droite montre la manipulation d'un loquet bleu via des poussoirs latéraux (flèches bleues), et l'autre en bas à droite illustre une interaction avec un composant vert/gris par un doigt, guidée par une flèche bleue. Les diagrammes indiquent les mouvements nécessaires sans spécifier de procédure complète.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_252_image_2.png",
@@ -655,7 +733,9 @@
     "format": "PNG",
     "sha256": "e350af5bf8750f915aae108edb907be6d332f0599ccd6661ff68f31487ac6a85",
     "status": "selected",
-    "description": null
+    "description": "Voici une vue schématique en perspective de l'intérieur d'un compartiment sortant, vraisemblablement un bac ou panneau d'accès d'imprimante. L'assemblage en plastique blanc expose des rails de guidage et des composants mécaniques internes alignés le long de l'axe. Une flèche bleue pointe spécifiquement vers une fente ovalaire située sur le bord inférieur droit du cadre, suggérant un point d'actionnement. Aucun texte ou étiquette n'est lisible sur le diagramme technique.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_254_image_2.png",
@@ -671,7 +751,9 @@
     "format": "PNG",
     "sha256": "86e331e45b8ac4f07547f37bfd21351b8e94c24eb22ae16fbed119ec313ec455",
     "status": "selected",
-    "description": null
+    "description": "L'image représente une vue perspective d'un composant mécanique, vraisemblablement un tiroir, partiellement extrait d'un boîtier d'appareil électroménager. Un objet est poussé vers le bas dans la fente centrale, indiqué par une large flèche bleue descendante. Deux encadrés textuels pointent vers cette zone supérieure avec le symbole \"MAX\" et des flèches descendant, définissant une limite de profondeur ou d'insertion. La surface du tiroir présente un motif régulier de lamelles ou rainures horizontales. L'illustration met en évidence la relation spatiale entre l'élément intérieur et la structure externe pour une maintenance.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_254_image_3.png",
@@ -687,7 +769,9 @@
     "format": "PNG",
     "sha256": "94e792378d77af289076828055c517ab3c4c1b56a0d1dfeacb50178bbe4c18ef",
     "status": "selected",
-    "description": null
+    "description": "Cet schéma illustre une cavité interne d'un appareil électroménager, montrant un rail métallique à barreaux en partie retiré de son emplacement principal. Deux boîtes rectangulaires signalent des repères supérieurs avec le texte \"MAX\" et des flèches orientées vers le bas : l'une pointe vers le bord avant du rail, l'autre vers sa structure arrière. Une large flèche bleue indique une direction de mouvement horizontale vers la gauche. Une main est visible en actionnant un petit composant vert situé sur l'extrémité arrière du rail métallique.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_254_image_4.png",
@@ -703,7 +787,9 @@
     "format": "PNG",
     "sha256": "442991d38963745233d18216ce67132511c1747c69a398f492166d4d89943c13",
     "status": "selected",
-    "description": null
+    "description": "L'image détaille l'assemblage d'un tiroir de machine à laver ou électroménager avec une grille de compartiments. Une structure métallique guide le tirage, visible en infériorité droite. La principale image montre un tiroir partiellement extrait. Des flèches bleues indiquent les mouvements d'insertion et extraction. Deux encadrés zoomés illustrent des détails mécaniques : l'un montre une pièce verte sur la tranche du tiroir sous manipulation manuelle, et l'autre détaille un rail métallique de guidage. Aucun texte n'est présent sur le schéma.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_256_image_3.png",
@@ -719,7 +805,9 @@
     "format": "PNG",
     "sha256": "717c4522fa0e1e307dd596e3eacc105dbb1e3ce5337b88107701e566b028806e",
     "status": "selected",
-    "description": null
+    "description": "Cette illustration schématique montre un tiroir de chargement ou un alimentateur pour une machine multifonction document. À droite, le corps vertical du dispositif comporte des unités de stockage empilées avec des indentations d'ouverture visibles. Le composant principal est un large plateau rectangulaire en gris s'étendant horizontalement depuis la machine vers une surface adjacente à gauche. Une flèche bleue indiquant la direction vers la droite figure sur le plateau. Aucun texte n'est lisible. La vue met en évidence le mécanisme d'extension du chargeur par rapport aux unités d'alimentation adjacentes.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_257_image_2.png",
@@ -735,7 +823,9 @@
     "format": "PNG",
     "sha256": "e8f7ff03447ec6047a8bab8c6141638c3ab5927172b2fec8958dcd926748242d",
     "status": "selected",
-    "description": null
+    "description": "L'image présente une vue technique d'un appareil à tiroirs verticaux, probablement une imprimante ou photocopieuse. Deux mains manipulent un plateau gris rectangulaire qu'on introduit dans la fente supérieure du dispositif. Une flèche bleue suggère le sens de l'insertion vers l'intérieur. Le boîtier principal comporte plusieurs rangées horizontales empilées et repose sur des pieds ajustables visibles en bas à droite. L'illustration met en évidence le positionnement correct de l'accessoire par rapport aux ouvertures de chargement du corps de machine.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_257_image_3.png",
@@ -751,7 +841,9 @@
     "format": "PNG",
     "sha256": "214d1d279d426e9af0273c5cdedfc0591aa8fbaf5ffd3a3d03f7ed5fa4e0ffdb",
     "status": "selected",
-    "description": null
+    "description": "Ce schéma illustre une machine photocopieuse ou imprimante à chargeurs multiples (CPS). La trappe avant est ouverte, révélant un mécanisme d'entrée avec un ciseau à papier. Deux flèches bleues soulignent un déplacement horizontal vers l'intérieur de la structure. Sur le côté droit, on observe trois tiroirs empilés verticalement. La base est équipée de roues pour le déplacement. Aucune étiquette textuelle ou numéro spécifique n'est visible sur cet extrait technique.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_258_image_1.png",
@@ -767,7 +859,9 @@
     "format": "PNG",
     "sha256": "7a8041bac126335f85b5603d637e1b53b22125ba50f7a201e3d8ed5ca52930a5",
     "status": "selected",
-    "description": null
+    "description": "L'image illustre la section d'alimentation en papier d'un multiposteur ou photocopieuse. On distingue des tiroirs empilés en arrière-plan et un rail de livraison partiellement ouvert. Un rouleau de papier grise s'insère dans l'appareil. Deux flèches bleues sur le mécanisme indiquent une orientation spatiale : une large flèche pointe vers la droite-bas, suggérant un glissement du tiroir ou de la plaque d'alignement, tandis qu'une plus petite flèche indique un mouvement vers le haut-gauche. Des leviers et des supports métalliques sont visibles à l'intérieur du boîtier, juste devant les tiroirs.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_258_image_2.png",
@@ -783,7 +877,9 @@
     "format": "PNG",
     "sha256": "c6962aca2a084269ac7d16dcbce8c3ff807f6ca34671ef3db7580b1258f4b1af",
     "status": "selected",
-    "description": null
+    "description": "L'image présente une vue schématique d'une machine à copier, focalisée sur le mécanisme d'une composante cylindrique ou cassette. Des flèches bleues courbes indiquent que la pièce grise doit être retournée en dehors tout en s'ouvrant. Intérieurement, un ensemble de leviers et pistes cam est visible en dessin technique noir. Le bas du dispositif demeure aligné avec l'appareil, tandis que le haut se soulève sur une articulation spécifique. Un support mobile ou charnant soutient la structure inférieure. Aucun texte lisiblement identifiable n'est présent sur les éléments illustrés.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_263_image_2.png",
@@ -799,7 +895,9 @@
     "format": "PNG",
     "sha256": "3899b57a236b1390ce27fb4fa2f0c3fcfdf6604d79000ab5d9805ee397ce4393",
     "status": "selected",
-    "description": null
+    "description": "L'image représente un schéma technique d'une machine multifonction ou photocopieuse avec le plateau d'alimentation papier relevé. Une vue agrandie en encadré à droite détaille un composant rectangulaire situé sur l'arrière du module d'entrée de papier. Une flèche bleue descendante indique de presser vers le bas cet élément. Aucun texte ou numéro de pièce n'est lisiblement visible, mais la figure illustre une interaction mécanique nécessaire au fonctionnement.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_263_image_3.png",
@@ -815,7 +913,9 @@
     "format": "PNG",
     "sha256": "4688980edf5db5f69787b32a9afc82e679f6fa94012bf521077cc79124f3ddc2",
     "status": "selected",
-    "description": null
+    "description": "Il s'agit d'un photocopieur multifonction vu en perspective, avec la trappe du scannateur ouverte, révélant la grande surface de verre plate. Une main maintient un chiffon et nettoie une plaque rectangulaire située sur le panneau avant droit, à l'adjacency immédiate des boutons de commande. Le tiroir d'alimentation papier est partiellement visible en bas à gauche.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_264_image_2.png",
@@ -831,7 +931,9 @@
     "format": "PNG",
     "sha256": "54bd746e97d2cc85a624a24ccb4bf48fa9597790746654c20c1b95c0f2d4b968",
     "status": "selected",
-    "description": null
+    "description": "L'image présente la vue latérale inférieure d'une imprimante multifonctionnelle avec son panneau d'accès technique ouvert sur le côté gauche. Une main nettoie un rail ou fente horizontale située dans cette zone ouverte. Au-dessus de cet espace, se trouve le plateau de verre du scanneur et l'ensemble des tiroirs à papier. À l'intérieur, on distingue des structures métalliques plates et une feuille de papier ou un capuchon coincé au fond. Aucune inscription de numéro de pièce n'est lisible.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_264_image_3.png",
@@ -847,7 +949,9 @@
     "format": "PNG",
     "sha256": "7d2bf8b471c5a3f04f5ed4fa62487d49d595e8f74674bb2dfdba3ef147f67ce9",
     "status": "selected",
-    "description": null
+    "description": "Cette image illustre une imprimante multifonction avec son capot de scanner ouvert vers le haut. Une main, issue d'un bras visible à la gauche, place un objet plat sur la vitre d'entrée du scanner. En contrebas, le panneau de contrôle affiche des boutons et un écran. La sortie de papier s'étend horizontalement en bas à droite. L'appareil est représenté en vue schématique sans légende textuelle spécifique.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_265_image_1.png",
@@ -863,7 +967,9 @@
     "format": "PNG",
     "sha256": "d30f0b379dfb17058bf84ae8c942f803b9ee17147664a04824b0e08e6c52bff3",
     "status": "selected",
-    "description": null
+    "description": "Cette vue de profil détaille une machine à copier ou multifonctionnelle avec son capot relevé. Une main nettoie la surface vitrée du document feeder en frottant la zone scannée avec un chiffon. Le panneau de commande, muni d'un écran LCD et de plusieurs boutons, est visible à droite, au niveau inférieur. On identifie également le bac à papier situé sous le lit de scan et les ouvertures d'aération sur le côté du châssis principal.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_265_image_2.png",
@@ -879,7 +985,9 @@
     "format": "PNG",
     "sha256": "f9b16fa2e3f170c10c4a8691823763e571afdcc2d209491023f998cc6d5694eb",
     "status": "selected",
-    "description": null
+    "description": "L'image présente une machine multifonction bureautique complexe vue de face. Une feuille de papier repose sur la surface supérieure du unit d'imagerie ou de numérisation, indiquant l'accès au plateau de travail. Sur le côté gauche, un panneau de contrôle rectangulaire est intégré à l'encore latérale inférieure. En bas, le tiroir d'entrée papier avec ses guides en filigrane est visible, ainsi qu'un plateau de triage ou de sortie situé à droite. Une flèche bleue courbe pointe vers le haut sur l'unité principale supérieure, suggérant un mouvement mécanique pour son ouverture ou démontage. Aucun texte n'est identifiable sur le dispositif.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_266_image_3.png",
@@ -895,7 +1003,9 @@
     "format": "PNG",
     "sha256": "4e4b8ffba91710f66ae9bbd16ade8bd5f19de2ad35699356bfad30cd22a20119",
     "status": "selected",
-    "description": null
+    "description": "Cette image présente la partie interne inférieure d'une machine à laver, montrant le séparateur de charge ouvert. Une flèche bleue oriente l'attention vers un mécanisme situé sur le fond du panneau supérieur, suggérant une action de pression ou tirage vers le haut. On distingue les fentes métalliques pour pièces de monnaie et les orifices du tiroir lessive en bas à gauche. L'ensemble est soutenu par des charnières visibles. Le schéma illustre visuellement l'emplacement d'un composant technique, probablement lié à la sécurité ou à la fonction pièce, sans détailler le fonctionnement.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_266_image_4.png",
@@ -911,7 +1021,9 @@
     "format": "PNG",
     "sha256": "87ca865552daf8b8b004b28c5e9ea51b8e23a39da31ae195e1887fb9fdbf48de",
     "status": "selected",
-    "description": null
+    "description": "Cette vue schématique montre une unité de transfert ouverte d'impression laser. Un panneau gris à l'avant est indiqué par une flèche bleue pour un mouvement de basculement vers le bas. Sous le panneau, la structure interne apparaît défectueuse ou en position incorrecte, avec des pièces tordues ressemblant aux cibles de toner. Aucun texte n'est lisiblement identifiable dans ce diagramme.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_266_image_5.png",
@@ -927,7 +1039,9 @@
     "format": "PNG",
     "sha256": "431ab3aa4e55ad67e4374a1f0c676be42c573ac8d1052f2cb2e53e70d2ad8459",
     "status": "selected",
-    "description": null
+    "description": "Cette vue technique illustre le secteur supérieur arrière d'une machine à toner ou photocopieuse. À l'extrémité gauche, un composant rectangulaire de type rouleau de transport (avec rainures) est mis en évidence par une flèche bleue qui pointe vers le bas. L'accès semble être facilité par une ouverture du carter, révélant les éléments mécaniques internes comme des engrenages et leviers dans la partie droite. Aucun numéro d'identification ni texte lisible distinct n'apparaît sur cette coupe de dispositif.",
+    "description_model": "qwen3.5:4b",
+    "description_status": "completed"
   },
   {
     "filename": "AltaLink_C81XX_mfp_ug_fr_page_267_image_2.png",
