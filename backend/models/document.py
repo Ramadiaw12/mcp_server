@@ -34,8 +34,8 @@ class DocumentChunk(Base):
     chunk_index = Column(Integer, nullable=False)
 
     # Contenu textuel et métadonnées
-    content = Column(Text, nullable=False)
-    metadata = Column(JSON, nullable=False, default=dict)
+    content = Column(Text, nullable=False) # ici on stocke le contenu textuel du chunk
+    chunk_metadata = Column("metadata", JSON, nullable=False, default=dict) # ici on stocke les métadonnées du chunk sous forme de JSON
 
     # Embedding 768 dimensions
     embedding = Column(
