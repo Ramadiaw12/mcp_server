@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Garanties</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/warranty.css">
+</head>
+<body data-page="warranty" data-title="Garanties" data-subtitle="Vérifiez la couverture d’un équipement par son numéro de série">
+<div class="app">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="overlay" id="overlay"></div>
+  <div class="main">
+    <header id="header" class="header"></header>
+    <main class="content">
+      <div class="w-layout">
+        <div class="stack">
+          <section class="card">
+            <div class="card-header"><div class="card-title"><span class="icon-box sm"><i data-lucide="scan-search"></i></span>Rechercher une garantie</div></div>
+            <form class="w-search" id="wForm">
+              <div class="search-box"><i data-lucide="hash"></i><input class="input" id="serial" placeholder="Numéro de série (ex. SN-48213-A)" aria-label="Numéro de série" autocomplete="off"></div>
+              <button class="btn btn-primary" type="submit"><i data-lucide="search"></i>Vérifier</button>
+            </form>
+            <div class="w-examples">Essayer :
+              <button class="chip" data-s="SN-48213-A">SN-48213-A</button>
+              <button class="chip" data-s="SN-30917-B">SN-30917-B</button>
+              <button class="chip" data-s="SN-77120-C">SN-77120-C</button>
+            </div>
+          </section>
+          <section id="result"></section>
+        </div>
+
+        <aside class="card">
+          <div class="card-header"><div class="card-title"><span class="icon-box sm teal"><i data-lucide="info"></i></span>Statuts</div></div>
+          <div class="list">
+            <div class="list-item"><span class="badge badge-success">Active</span><small class="grow">Garantie en cours de validité</small></div>
+            <div class="list-item"><span class="badge badge-danger">Expirée</span><small class="grow">Date de fin dépassée</small></div>
+            <div class="list-item"><span class="badge badge-warning">Non commencée</span><small class="grow">Début de garantie dans le futur</small></div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../components/sidebar.js"></script>
+<script src="../components/navbar.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/warranty.js"></script>
+</body>
+</html>

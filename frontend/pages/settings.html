@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Paramètres</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="settings" data-title="Paramètres" data-subtitle="Profil, préférences et compte">
+<div class="app">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="overlay" id="overlay"></div>
+  <div class="main">
+    <header id="header" class="header"></header>
+    <main class="content">
+      <div class="grid grid-2" style="align-items:start">
+
+        <div class="stack">
+          <section class="card">
+            <div class="card-header"><div class="card-title"><span class="icon-box sm"><i data-lucide="user"></i></span>Profil utilisateur</div></div>
+            <div class="profile-top"><div class="avatar">TS</div><div><b>Technicien SAV</b><div class="card-sub">Équipe maintenance</div></div></div>
+            <form id="profileForm" class="form-grid">
+              <div class="field"><label for="fn">Prénom</label><input class="input" id="fn" value="Technicien"></div>
+              <div class="field"><label for="ln">Nom</label><input class="input" id="ln" value="SAV"></div>
+              <div class="field full"><label for="em">E-mail professionnel</label><input class="input" id="em" type="email" value="technicien@savia.app"></div>
+              <div class="field full"><label for="rl">Fonction</label><input class="input" id="rl" value="Technicien de maintenance"></div>
+              <div class="full card-footer" style="margin-top:2px"><button class="btn btn-primary" type="submit"><i data-lucide="save"></i>Enregistrer</button></div>
+            </form>
+          </section>
+
+          <section class="card">
+            <div class="card-header"><div class="card-title"><span class="icon-box sm red"><i data-lucide="user-cog"></i></span>Gestion du compte</div></div>
+            <div class="set-row"><div><b>Mot de passe</b><small>Dernière modification il y a 3 mois</small></div><button class="btn btn-secondary btn-sm" data-t="Lien de réinitialisation envoyé">Modifier</button></div>
+            <div class="set-row"><div><b>Exporter mes données</b><small>Télécharger l’historique et les préférences</small></div><button class="btn btn-secondary btn-sm" data-t="Export en préparation">Exporter</button></div>
+            <div class="set-row"><div><b>Supprimer le compte</b><small>Action irréversible</small></div><button class="btn btn-danger btn-sm" data-t="Contactez un administrateur pour supprimer le compte">Supprimer</button></div>
+          </section>
+        </div>
+
+        <div class="stack">
+          <section class="card">
+            <div class="card-header"><div class="card-title"><span class="icon-box sm teal"><i data-lucide="sliders-horizontal"></i></span>Préférences</div></div>
+            <div class="set-row"><div><b>Langue</b><small>Langue de l’interface et des réponses</small></div>
+              <select class="select" style="width:150px"><option>Français</option><option>English</option><option>العربية</option></select></div>
+            <div class="set-row"><div><b>Notifications</b><small>Alertes de garanties et nouveaux manuels</small></div><label class="toggle"><input type="checkbox" checked><span></span></label></div>
+            <div class="set-row"><div><b>Afficher les sources</b><small>Toujours citer manuels et pages</small></div><label class="toggle"><input type="checkbox" checked><span></span></label></div>
+          </section>
+
+          <section class="card">
+            <div class="card-header"><div class="card-title"><span class="icon-box sm amber"><i data-lucide="monitor"></i></span>Affichage</div></div>
+            <div class="set-row"><div><b>Densité compacte</b><small>Réduit les espacements des cartes</small></div><label class="toggle"><input type="checkbox" id="optCompact"><span></span></label></div>
+            <div class="set-row"><div><b>Réduire les animations</b><small>Désactive les transitions</small></div><label class="toggle"><input type="checkbox" id="optMotion"><span></span></label></div>
+          </section>
+        </div>
+
+      </div>
+    </main>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../components/sidebar.js"></script>
+<script src="../components/navbar.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/settings.js"></script>
+</body>
+</html>

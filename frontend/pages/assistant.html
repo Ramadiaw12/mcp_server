@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Assistant IA</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/assistant.css">
+</head>
+<body data-page="assistant" data-title="Assistant IA" data-subtitle="Posez vos questions techniques, obtenez des réponses sourcées">
+<div class="app">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="overlay" id="overlay"></div>
+  <div class="main">
+    <header id="header" class="header"></header>
+    <main class="content">
+      <section class="card chat-card">
+        <div class="chat-head">
+          <div class="who">
+            <span class="icon-box"><i data-lucide="sparkles"></i></span>
+            <div><b>Assistant SAVIA</b><div class="online">En ligne · base documentaire à jour</div></div>
+          </div>
+          <button class="btn btn-secondary btn-sm" id="newChat"><i data-lucide="plus"></i><span>Nouvelle conversation</span></button>
+        </div>
+
+        <div class="chat-messages" id="messages"></div>
+
+        <div class="chat-footer">
+          <div class="suggestions" id="suggestions">
+            <button class="chip" data-q="Comment diagnostiquer une panne d’alimentation sur un onduleur UX-900 ?"><i data-lucide="zap"></i>Panne d’alimentation UX-900</button>
+            <button class="chip" data-q="Que signifie le code erreur E-21 sur le MX-200 ?"><i data-lucide="octagon-alert"></i>Code erreur E-21</button>
+            <button class="chip" data-q="Quelle est la procédure de remplacement de la carte mère du MX-200 ?"><i data-lucide="wrench"></i>Remplacer la carte mère</button>
+            <button class="chip" data-q="Comment réinitialiser le routeur RX-450 aux paramètres d’usine ?"><i data-lucide="rotate-ccw"></i>Réinitialiser RX-450</button>
+          </div>
+          <form class="composer" id="composer">
+            <textarea id="input" rows="1" placeholder="Décrivez la panne ou posez votre question technique…" aria-label="Votre message"></textarea>
+            <button class="send" id="send" type="submit" aria-label="Envoyer"><i data-lucide="send-horizontal"></i></button>
+          </form>
+          <p class="hint">Entrée pour envoyer · Maj + Entrée pour un saut de ligne. Vérifiez toujours les sources citées.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../components/sidebar.js"></script>
+<script src="../components/navbar.js"></script>
+<script src="../components/chat.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/assistant.js"></script>
+</body>
+</html>

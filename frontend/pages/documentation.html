@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Documentation technique</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="documentation" data-title="Documentation technique" data-subtitle="Bibliothèque des manuels et guides PDF">
+<div class="app">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="overlay" id="overlay"></div>
+  <div class="main">
+    <header id="header" class="header"></header>
+    <main class="content">
+      <div class="toolbar">
+        <div class="search-box"><i data-lucide="search"></i><input id="q" placeholder="Rechercher dans les manuels…" aria-label="Recherche documentaire"></div>
+        <select class="select" id="fType" aria-label="Catégorie"><option value="">Toutes les catégories</option></select>
+        <select class="select" id="fEq" aria-label="Équipement"><option value="">Tous les équipements</option></select>
+        <div class="view-toggle">
+          <button id="vGrid" class="active" aria-label="Grille"><i data-lucide="layout-grid"></i></button>
+          <button id="vList" aria-label="Liste"><i data-lucide="list"></i></button>
+        </div>
+      </div>
+      <div class="docs" id="docs"></div>
+    </main>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../components/sidebar.js"></script>
+<script src="../components/navbar.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/documentation.js"></script>
+</body>
+</html>
