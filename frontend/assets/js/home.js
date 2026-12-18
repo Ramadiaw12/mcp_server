@@ -37,3 +37,30 @@
     }, { passive: true });
   }
 })();
+
+/* Titre : découpage en mots + mots clés surlignés */
+(function () {
+  const h = document.querySelector('[data-split]');
+  if (!h) return;
+  let i = 0;
+  const frag = document.createDocumentFragment();
+  [...h.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      n.textContent.split(/(\s+)/).forEach(t => {
+        if (!t) return;
+        if (/^\s+$/.test(t)) { frag.appendChild(document.createTextNode(' ')); return; }
+        const s = document.createElement('span');
+        s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = t;
+        frag.appendChild(s);
+      });
+    } else {
+      n.classList.add('w'); n.style.setProperty('--i', i++);
+      frag.appendChild(n);
+    }
+  });
+  h.replaceChildren(frag);
+  h.classList.add('split-ready');
+
+  const lead = document.querySelector('.hero p.lead');
+  if (lead) lead.innerHTML = lead.innerHTML.replace('étape par étape', '<em class="hl">étape par étape</em>');
+})();
