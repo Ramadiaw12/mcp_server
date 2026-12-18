@@ -4,24 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SAVIA — Diagnostic IA</title>
-  <script>
-    (function(){try{var t=localStorage.getItem('savia.theme');
-    document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}})();
-  </script>
+  <script>(function(){try{var t=localStorage.getItem('savia.theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/assistant.css">
 </head>
 <body class="chat-body" data-page="assistant" data-base="../">
+<div class="guard" id="guard"><span class="spin-lg"></span><p>Vérification de votre session…</p></div>
 <div id="navbar"></div>
 
 <main class="chat-wrap">
+  <div class="hist-overlay" id="histOverlay"></div>
+  <aside class="hist" id="hist" aria-label="Historique des conversations">
+    <div class="hist-head"><b>Historique</b><button class="hist-close" id="histClose" type="button" aria-label="Fermer"><i data-lucide="x"></i></button></div>
+    <button class="btn btn-primary btn-sm hist-new" id="newChat" type="button"><i data-lucide="plus"></i>Nouvelle conversation</button>
+    <div class="hist-list" id="histList"><p class="hist-empty">Chargement…</p></div>
+  </aside>
+
   <section class="chat" aria-label="Conversation avec SAVIA">
     <div class="chat-head">
       <div class="who">
         <span class="av"><i data-lucide="printer"></i></span>
         <div><b>SAVIA</b><small>Assistant de dépannage d’imprimantes</small></div>
       </div>
-      <button class="btn btn-ghost btn-sm" id="newChat" type="button"><i data-lucide="rotate-ccw"></i><span>Nouvelle conversation</span></button>
+      <button class="btn btn-ghost btn-sm hist-open" id="histOpen" type="button"><i data-lucide="history"></i><span>Historique</span></button>
     </div>
 
     <div class="chat-scroll" id="messages" aria-live="polite"></div>

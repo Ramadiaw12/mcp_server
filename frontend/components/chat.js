@@ -6,13 +6,13 @@ const SaviaChat = (() => {
     { icon: 'wifi-off',      text: 'Mon imprimante n’est pas détectée.' },
     { icon: 'droplets',      text: 'J’ai un problème de toner ou de cartouche.' }
   ];
-  let els = {}, busy = false;
+  let els = {}, busy = false, conversationId = null;
 
+  const unauthorized = () => location.replace('login.html?need=1');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>');
   const scrollDown = () => { els.messages.scrollTop = els.messages.scrollHeight; };
 
-  // Texte de l'API → paragraphes, étapes numérotées, puces
   function format(text) {
     let html = '', list = null;
     const close = () => { if (list) { html += `</${list}>`; list = null; } };
@@ -49,6 +49,26 @@ const SaviaChat = (() => {
     els.messages.appendChild(s); refreshIcons();
   }
 
+  function reset() { if (busy) return; conversationId = null; welcome(); els.input.focus(); }
+
+  async function open(id) {
+    if (busy) return;
+    busy = true; els.send.disabled = true;
+    els.messages.innerHTML = '';
+    addMsg('bot', `<span class="typing"><i></i><i></i><i></i><em>Chargement de la conversation…</em></span>`);
+    try {
+      const msgs = await SaviaAPI.getConversation(id);
+      conversationId = id;
+      els.messages.innerHTML = '';
+      if (!msgs.length) welcome();
+      msgs.forEach(m => m.role === 'user' ? addMsg('user', `<p>${esc(m.text)}</p>`) : addBot({ text: m.text, sources: m.sources }));
+    } catch (e) {
+      if (e.status === 401) return unauthorized();
+      els.messages.innerHTML = '';
+      addBot({ text: e.status === 404 ? 'Cette conversation est introuvable.' : 'Impossible de charger cette conversation.' }, true);
+    } finally { busy = false; els.send.disabled = false; }
+  }
+
   async function send(text) {
     text = (text || '').trim();
     if (!text || busy) return;
@@ -58,12 +78,16 @@ const SaviaChat = (() => {
     els.input.value = ''; els.input.style.height = 'auto';
     const typing = addMsg('bot', `<span class="typing"><i></i><i></i><i></i><em>SAVIA analyse votre problème…</em></span>`);
     try {
-      const res = await SaviaAPI.ask(text);
+      const res = await SaviaAPI.ask(text, conversationId);
       typing.remove();
-      addBot(res.text.trim() ? res : { text: 'Je n’ai pas reçu de réponse exploitable. Pouvez-vous reformuler votre problème ?', sources: [] }, !res.text.trim());
+      if (res.conversationId) conversationId = res.conversationId;
+      const empty = !res.text.trim();
+      addBot(empty ? { text: 'Je n’ai pas reçu de réponse exploitable. Pouvez-vous reformuler votre problème ?', sources: [] } : res, empty);
+      if (els.onChange) els.onChange(conversationId);
     } catch (err) {
       typing.remove();
-      addBot({ text: 'Impossible de joindre SAVIA pour le moment. Vérifiez votre connexion puis réessayez.' }, true);
+      if (err.status === 401) return unauthorized();
+      addBot({ text: err instanceof ApiError ? err.message : 'Impossible de joindre SAVIA pour le moment. Réessayez.' }, true);
     } finally { busy = false; els.send.disabled = false; els.input.focus(); }
   }
 
@@ -75,7 +99,7 @@ const SaviaChat = (() => {
     });
     o.input.addEventListener('input', () => { o.input.style.height = 'auto'; o.input.style.height = Math.min(o.input.scrollHeight, 130) + 'px'; });
     o.messages.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) send(b.dataset.q); });
-    o.newChat?.addEventListener('click', () => { if (!busy) { welcome(); o.input.focus(); } });
+    o.newChat?.addEventListener('click', reset);
   }
-  return { init, send };
+  return { init, send, open, reset };
 })();

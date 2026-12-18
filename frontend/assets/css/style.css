@@ -126,3 +126,28 @@ svg.lucide{width:18px;height:18px;stroke-width:2;flex-shrink:0}
   .nav.scrolled .nav-in{height:52px}
 }
 
+
+/* ===== Navbar : zone compte ===== */
+.nav-auth{display:flex;align-items:center;gap:6px;margin-left:8px}
+.nav-login{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;font-weight:600;font-size:14px;color:var(--text);transition:background .2s,color .2s}
+.nav-login:hover{background:var(--soft);color:var(--primary)}
+.nav-signup{border-radius:999px;padding:0 16px;height:38px}
+.user-menu{position:relative}
+.user-btn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;padding:0;border:2px solid var(--border);background:var(--surface);transition:transform .2s,border-color .2s}
+.user-btn:hover{transform:translateY(-1px);border-color:var(--primary)}
+.user-av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--btn-a),var(--btn-b))}
+.user-drop{position:absolute;right:0;top:calc(100% + 12px);min-width:230px;padding:8px;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow-h);opacity:0;visibility:hidden;transform:translateY(-6px) scale(.98);transform-origin:top right;transition:all .2s}
+.user-drop.open{opacity:1;visibility:visible;transform:none}
+.user-info{padding:10px 12px 12px;border-bottom:1px solid var(--border);margin-bottom:6px}
+.user-info b{display:block;font-size:14px}
+.user-info small{display:block;color:var(--muted);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:200px}
+.user-drop a,.user-drop button{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:10px;font-size:14px;color:var(--text);text-align:left;transition:background .2s,color .2s}
+.user-drop a:hover,.user-drop button:hover{background:var(--soft);color:var(--primary)}
+.user-drop #logoutBtn:hover{background:rgba(229,72,77,.10);color:#D6393F}
+
+@media (max-width:640px){
+  .nav-signup,.nav-login .lbl{display:none}
+  .nav-login{padding:0;width:40px;height:40px;justify-content:center;border:1px solid var(--border);background:var(--surface)}
+  .nav-auth{margin-left:4px}
+}
+@media (max-width:420px){.logo-word{display:none}}

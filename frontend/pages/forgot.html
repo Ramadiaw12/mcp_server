@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Mot de passe oublié</title>
+  <script>(function(){try{var t=localStorage.getItem('savia.theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/auth.css">
+</head>
+<body class="auth-body" data-page="forgot" data-base="../">
+<div id="navbar"></div>
+<main class="auth-main">
+  <section class="auth-card">
+    <aside class="auth-aside">
+      <a class="aside-logo" href="../index.html"><span><i data-lucide="printer"></i></span>SAVIA</a>
+      <div>
+        <h2>Un oubli ? Pas de souci, on vous remet sur la bonne voie.</h2>
+        <ul>
+          <li><i data-lucide="check"></i>Lien de réinitialisation par e-mail</li>
+          <li><i data-lucide="check"></i>Lien à usage unique et limité dans le temps</li>
+        </ul>
+      </div>
+      <small>© SAVIA</small>
+    </aside>
+
+    <div class="auth-panel">
+      <h1 class="auth-title" id="title">Mot de passe oublié</h1>
+      <p class="auth-sub" id="sub">Saisissez votre adresse e-mail : nous vous enverrons un lien pour choisir un nouveau mot de passe.</p>
+      <div class="alert" id="alert" role="alert"><i data-lucide="info"></i><span></span></div>
+
+      <form data-auth="forgot" novalidate>
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <div class="control"><i data-lucide="mail" class="lead-ic"></i>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com"></div>
+          <span class="err"></span>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit"><span class="spin"></span><span>Envoyer le lien</span></button>
+      </form>
+
+      <form data-auth="reset" hidden novalidate>
+        <div class="field">
+          <label for="npassword">Nouveau mot de passe</label>
+          <div class="control"><i data-lucide="lock" class="lead-ic"></i>
+            <input id="npassword" name="password" type="password" autocomplete="new-password" placeholder="8 caractères minimum">
+            <button type="button" class="eye" data-eye aria-label="Afficher le mot de passe"><i data-lucide="eye" class="e-show"></i><i data-lucide="eye-off" class="e-hide"></i></button></div>
+          <div class="strength" id="strength"><div class="bar"><i></i></div><small></small></div>
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="nconfirm">Confirmer le mot de passe</label>
+          <div class="control"><i data-lucide="shield-check" class="lead-ic"></i>
+            <input id="nconfirm" name="confirm" type="password" autocomplete="new-password" placeholder="Retapez votre mot de passe"></div>
+          <span class="err"></span>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit"><span class="spin"></span><span>Mettre à jour le mot de passe</span></button>
+      </form>
+
+      <p class="auth-switch">Vous vous en souvenez ? <a class="link" href="login.html">Se connecter</a></p>
+      <p class="center"><a class="auth-back" href="../index.html"><i data-lucide="arrow-left"></i>Retour à l’accueil</a></p>
+    </div>
+  </section>
+</main>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../components/navbar.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/auth.js"></script>
+</body>
+</html>

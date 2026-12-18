@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Inscription</title>
+  <script>(function(){try{var t=localStorage.getItem('savia.theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/auth.css">
+</head>
+<body class="auth-body" data-page="register" data-base="../">
+<div id="navbar"></div>
+<main class="auth-main">
+  <section class="auth-card">
+    <aside class="auth-aside">
+      <a class="aside-logo" href="../index.html"><span><i data-lucide="printer"></i></span>SAVIA</a>
+      <div>
+        <h2>Créez votre compte et résolvez vos pannes plus sereinement.</h2>
+        <ul>
+          <li><i data-lucide="check"></i>Diagnostic guidé, étape par étape</li>
+          <li><i data-lucide="check"></i>Un historique qui vous appartient</li>
+          <li><i data-lucide="check"></i>Imprimantes et photocopieurs</li>
+        </ul>
+      </div>
+      <small>© SAVIA</small>
+    </aside>
+
+    <div class="auth-panel">
+      <h1 class="auth-title">Créer un compte</h1>
+      <p class="auth-sub">Quelques secondes suffisent pour commencer votre diagnostic.</p>
+      <div class="alert" id="alert" role="alert"><i data-lucide="info"></i><span></span></div>
+
+      <form data-auth="register" novalidate>
+        <div class="field">
+          <label for="name">Nom complet</label>
+          <div class="control"><i data-lucide="user" class="lead-ic"></i>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Votre nom"></div>
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <div class="control"><i data-lucide="mail" class="lead-ic"></i>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com"></div>
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="password">Mot de passe</label>
+          <div class="control"><i data-lucide="lock" class="lead-ic"></i>
+            <input id="password" name="password" type="password" autocomplete="new-password" placeholder="8 caractères minimum">
+            <button type="button" class="eye" data-eye aria-label="Afficher le mot de passe"><i data-lucide="eye" class="e-show"></i><i data-lucide="eye-off" class="e-hide"></i></button></div>
+          <div class="strength" id="strength"><div class="bar"><i></i></div><small></small></div>
+          <span class="err"></span>
+        </div>
+        <div class="field">
+          <label for="confirm">Confirmer le mot de passe</label>
+          <div class="control"><i data-lucide="shield-check" class="lead-ic"></i>
+            <input id="confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Retapez votre mot de passe"></div>
+          <span class="err"></span>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit"><span class="spin"></span><span>Créer mon compte</span></button>
+      </form>
+
+      <p class="auth-switch">Vous avez déjà un compte ? <a class="link" href="login.html">Se connecter</a></p>
+      <p class="center"><a class="auth-back" href="../index.html"><i data-lucide="arrow-left"></i>Retour à l’accueil</a></p>
+    </div>
+  </section>
+</main>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../components/navbar.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/auth.js"></script>
+</body>
+</html>
