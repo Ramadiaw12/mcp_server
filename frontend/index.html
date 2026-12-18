@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAVIA — Assistant intelligent de dépannage d’imprimantes</title>
+  <meta name="description" content="SAVIA vous guide pas à pas pour diagnostiquer et résoudre vos pannes d’imprimante et de photocopieur.">
+  <script>
+    (function(){try{var t=localStorage.getItem('savia.theme');
+    document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
+</head>
+<body data-page="home" data-base="">
+<div id="navbar"></div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow rise"><span class="pulse"></span>Dépannage guidé par IA</span>
+        <h1 class="serif rise" style="--d:.1s">Vos problèmes d’imprimante, nos solutions <span class="mark">intelligentes</span>.</h1>
+        <p class="lead rise" style="--d:.2s">SAVIA est votre assistant intelligent de dépannage. Décrivez votre problème technique et obtenez un accompagnement clair, étape par étape, pour identifier et résoudre votre panne.</p>
+        <div class="hero-actions rise" style="--d:.3s">
+          <a class="btn btn-primary" href="pages/assistant.html">Commencer un diagnostic <i data-lucide="arrow-right" class="arr"></i></a>
+          <a class="btn btn-ghost" href="#how">Découvrir SAVIA <i data-lucide="chevron-down"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="stage">
+        <div class="glow"></div>
+        <div class="scene">
+          <div class="floor"></div>
+          <div class="tilt" id="tilt">
+            <div class="laptop" id="laptop" tabindex="0" role="button" aria-label="Ouvrir ou refermer l’ordinateur">
+              <div class="deck"><div class="keys"></div><div class="pad"></div></div>
+              <div class="edge edge-f"></div><div class="edge edge-l"></div><div class="edge edge-r"></div>
+              <div class="hinge">
+                <div class="lid">
+                  <div class="lid-face lid-front">
+                    <div class="screen">
+                      <div class="s-ui">
+                        <div class="s-bar"><span class="d"></span><span class="d"></span><span class="d"></span><b>SAVIA · Diagnostic</b></div>
+                        <div class="s-body">
+                          <div class="s-msg s-user">Mon imprimante affiche « bourrage papier »</div>
+                          <div class="s-msg s-dots"><i></i><i></i><i></i></div>
+                          <div class="s-msg s-bot">Pas de panique, suivons ces étapes :
+                            <ol class="s-steps">
+                              <li style="--i:0">Éteignez l’imprimante</li>
+                              <li style="--i:1">Ouvrez le capot arrière</li>
+                              <li style="--i:2">Retirez doucement la feuille</li>
+                              <li style="--i:3">Refermez et rallumez</li>
+                            </ol>
+                            <span class="s-ok">✓ Prête à imprimer</span>
+                          </div>
+                        </div>
+                        <div class="s-input"><span>Décrivez votre problème…</span><i class="s-send"></i></div>
+                      </div>
+                      <div class="glare"></div>
+                      <div class="screen-off"></div>
+                    </div>
+                  </div>
+                  <div class="lid-face lid-back"><i data-lucide="printer"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fchip c1" style="--d:3s"><span class="ico"><i data-lucide="file-warning"></i></span>Bourrage détecté</div>
+        <div class="fchip c2" style="--d:4.4s"><span class="ico"><i data-lucide="list-checks"></i></span>Étape 2 sur 4</div>
+        <div class="fchip c3 ok" style="--d:9s"><span class="ico"><i data-lucide="check"></i></span>Problème résolu</div>
+        <div class="tap-hint" id="tapHint"><i data-lucide="mouse-pointer-click"></i>Cliquez pour refermer l’ordinateur</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="head" data-reveal>
+        <span class="eyebrow">Simple et rapide</span>
+        <h2 class="serif">Comment ça marche ?</h2>
+        <p>Trois étapes suffisent pour passer de la panne à la solution.</p>
+      </div>
+      <div class="grid g3 steps-grid">
+        <article class="card spot step" data-reveal style="--d:.05s"><span class="num">1</span>
+          <div class="ibox"><i data-lucide="message-square-text"></i></div>
+          <h3>Décrivez votre problème</h3><p>Expliquez la panne ou le message d’erreur rencontré.</p></article>
+        <article class="card spot step" data-reveal style="--d:.15s"><span class="num">2</span>
+          <div class="ibox"><i data-lucide="sparkles"></i></div>
+          <h3>Analyse intelligente</h3><p>SAVIA recherche les informations pertinentes et identifie les pistes de résolution.</p></article>
+        <article class="card spot step" data-reveal style="--d:.25s"><span class="num">3</span>
+          <div class="ibox"><i data-lucide="list-checks"></i></div>
+          <h3>Solution guidée</h3><p>Recevez des instructions claires pour résoudre votre problème.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLÈMES PRIS EN CHARGE -->
+  <section class="section alt" id="problems">
+    <div class="container">
+      <div class="head" data-reveal>
+        <span class="eyebrow">Domaines d’aide</span>
+        <h2 class="serif">Problèmes pris en charge</h2>
+        <p>Cliquez sur une catégorie pour démarrer un diagnostic.</p>
+      </div>
+      <div class="grid g3">
+        <a class="card spot problem" data-reveal style="--d:.03s" href="pages/assistant.html?q=J%E2%80%99ai%20un%20bourrage%20papier%20sur%20mon%20imprimante.">
+          <div class="ibox"><i data-lucide="file-warning"></i></div><h3>Bourrage papier</h3><p>Feuille coincée, message de bourrage, papier froissé.</p><span class="go">Diagnostiquer <i data-lucide="arrow-right"></i></span></a>
+        <a class="card spot problem" data-reveal style="--d:.1s" href="pages/assistant.html?q=Mon%20imprimante%20n%E2%80%99est%20pas%20d%C3%A9tect%C3%A9e%20ou%20ne%20se%20connecte%20pas.">
+          <div class="ibox"><i data-lucide="wifi-off"></i></div><h3>Problème de connexion</h3><p>Imprimante introuvable, Wi-Fi, USB ou réseau.</p><span class="go">Diagnostiquer <i data-lucide="arrow-right"></i></span></a>
+        <a class="card spot problem" data-reveal style="--d:.17s" href="pages/assistant.html?q=Mon%20imprimante%20affiche%20une%20erreur%20d%E2%80%99impression.">
+          <div class="ibox"><i data-lucide="octagon-alert"></i></div><h3>Erreur d’impression</h3><p>Travail bloqué, code d’erreur, file d’attente figée.</p><span class="go">Diagnostiquer <i data-lucide="arrow-right"></i></span></a>
+        <a class="card spot problem" data-reveal style="--d:.24s" href="pages/assistant.html?q=Mes%20impressions%20sont%20de%20mauvaise%20qualit%C3%A9.">
+          <div class="ibox"><i data-lucide="image"></i></div><h3>Qualité d’impression insuffisante</h3><p>Traînées, pages pâles, couleurs décalées.</p><span class="go">Diagnostiquer <i data-lucide="arrow-right"></i></span></a>
+        <a class="card spot problem" data-reveal style="--d:.31s" href="pages/assistant.html?q=J%E2%80%99ai%20un%20probl%C3%A8me%20de%20toner%20ou%20de%20cartouche.">
+          <div class="ibox"><i data-lucide="droplets"></i></div><h3>Cartouche ou toner</h3><p>Cartouche non reconnue, niveau faible, remplacement.</p><span class="go">Diagnostiquer <i data-lucide="arrow-right"></i></span></a>
+        <a class="card spot problem" data-reveal style="--d:.38s" href="pages/assistant.html?q=J%E2%80%99ai%20un%20probl%C3%A8me%20avec%20le%20scanner%20ou%20le%20photocopieur.">
+          <div class="ibox"><i data-lucide="scan-line"></i></div><h3>Scanner et photocopieur</h3><p>Numérisation impossible, copies de mauvaise qualité.</p><span class="go">Diagnostiquer <i data-lucide="arrow-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POURQUOI SAVIA -->
+  <section class="section" id="why">
+    <div class="container why-grid">
+      <div data-reveal>
+        <span class="eyebrow">Nos atouts</span>
+        <h2 class="serif">Pourquoi SAVIA ?</h2>
+        <p>Un assistant pensé pour vous faire gagner du temps et vous accompagner calmement, de la panne à la solution.</p>
+      </div>
+      <div class="why-list">
+        <div class="card spot why" data-reveal style="--d:.05s"><div class="ibox"><i data-lucide="clock"></i></div><div><h3>Disponible à tout moment</h3><p>Une assistance prête quand vous en avez besoin.</p></div></div>
+        <div class="card spot why" data-reveal style="--d:.12s"><div class="ibox"><i data-lucide="route"></i></div><div><h3>Diagnostic guidé</h3><p>Des questions simples pour cerner la panne.</p></div></div>
+        <div class="card spot why" data-reveal style="--d:.19s"><div class="ibox"><i data-lucide="list-ordered"></i></div><div><h3>Réponses structurées</h3><p>Des étapes claires, faciles à suivre.</p></div></div>
+        <div class="card spot why" data-reveal style="--d:.26s"><div class="ibox"><i data-lucide="wrench"></i></div><div><h3>Accompagnement adapté</h3><p>Des conseils ajustés à votre problème technique.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-wrap">
+    <div class="container">
+      <div class="cta" data-reveal>
+        <h2 class="serif">Prêt à résoudre votre problème ?</h2>
+        <a class="btn btn-light" href="pages/assistant.html">Lancer mon diagnostic <i data-lucide="arrow-right" class="arr"></i></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-in">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark"><i data-lucide="printer"></i></span><span>SAVIA</span></a>
+      <p>Assistant intelligent de dépannage pour imprimantes et photocopieurs.</p>
+    </div>
+    <small>© <span id="year"></span> SAVIA. Tous droits réservés.</small>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="components/navbar.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/home.js"></script>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
