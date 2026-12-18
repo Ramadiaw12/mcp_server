@@ -21,6 +21,7 @@ class DocumentRetriever:
         question: str,
         top_k: int = 5,
         content_types: list[str] | None = None,
+        document_name: str | None = None,
     ) -> list[dict[str, Any]]:
         """
         Recherche les chunks les plus pertinents pour une question.
@@ -67,6 +68,12 @@ class DocumentRetriever:
 
             statement = statement.where(
                 DocumentChunk.content_type.in_(content_types)
+            )
+        # Ici, on vérifie si l'utilisateur a spécifié un nom de document. 
+        # Si c'est le cas, on filtre les résultats pour ne garder que ceux qui correspondent à ce nom. C'est comme si tu avais un super assistant qui comprend le sens des mots et qui peut te donner les réponses les plus pertinentes en un clin d'œil !
+        if document_name:
+            statement = statement.where(
+                DocumentChunk.document_name == document_name
             )
 
         # 4. Exécuter la recherche
