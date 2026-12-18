@@ -30,11 +30,11 @@ class AnswerGenerator:
                 {chunk['content'][:2500]}
                 """
             )
-
+        # ici, nous joignons tous les passages pour créer un contexte complet qui sera utilisé pour générer la réponse. C'est comme si tu avais un super assistant qui comprend le sens des mots et qui peut te donner les réponses les plus pertinentes 
         context = "\n".join(context_parts)
 
         document_name = chunks[0]["document_name"]
-        # on definit le prompt pour le modèle de langage en incluant la question, le nom du document et le contexte construit à partir des chunks. C'est comme si tu avais un super assistant qui comprend le sens des mots et qui peut te donner les réponses les plus pertinentes en un clin d'œil !
+        # on definit
         prompt = f"""
             Tu es SAVIA, un assistant technique spécialisé dans le
             support après-vente des équipements électroniques.
@@ -63,7 +63,15 @@ class AnswerGenerator:
 
             RÉPONSE :
             """
-
+        # on appelle le modèle de langage avec le prompt construit pour générer la réponse technique. C'est comme si tu avais un super assistant qui comprend le sens des mots et qui peut te donner les réponses les plus pertinentes 
         response = self.llm.invoke(prompt)
+
+        # on affiche des informations de débogage pour vérifier le type de réponse, le contenu, les arguments supplémentaires et les métadonnées de la réponse. C'est comme si tu avais un super assistant qui comprend le sens des mots et qui peut te donner les réponses les plus pertinentes 
+        print("\n--- DEBUG QWEN ---")
+        print("Type :", type(response))
+        print("Content :", repr(response.content))
+        print("Additional kwargs :", response.additional_kwargs)
+        print("Response metadata :", response.response_metadata)
+        print("--- FIN DEBUG ---\n")
 
         return response.content
