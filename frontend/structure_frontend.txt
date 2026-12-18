@@ -1,0 +1,27 @@
+.
+├── assets
+│   ├── css
+│   │   ├── assistant.css
+│   │   ├── dashboard.css
+│   │   ├── style.css
+│   │   └── warranty.css
+│   ├── images
+│   └── js
+│       ├── api.js
+│       ├── assistant.js
+│       ├── dashboard.js
+│       ├── main.js
+│       └── warranty.js
+├── components
+│   ├── chat.js
+│   ├── navbar.js
+│   └── sidebar.js
+├── index.html
+├── pages
+│   ├── assistant.html
+│   ├── dashboard.html
+│   ├── history.html
+│   └── warranty.html
+└── structure_frontend.txt
+
+7 directories, 18 files
