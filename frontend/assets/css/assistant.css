@@ -65,3 +65,11 @@ body.chat-body{height:100vh;height:100dvh;display:flex;flex-direction:column;ove
   .hint{display:none}
   .composer{margin:0 10px 10px}
 }
+
+/* ===== Feedback au clic ===== */
+.send:active{transform:scale(.93)}
+.sugg:active{transform:translateY(0) scale(.97)}
+.msg.bot .bubble{transition:box-shadow .25s,border-color .25s}
+.msg.bot .bubble:hover{box-shadow:var(--shadow);border-color:rgba(49,91,133,.28)}
+.src{transition:background .2s,transform .2s}
+.src:hover{background:var(--primary);color:#fff;transform:translateY(-1px)}
