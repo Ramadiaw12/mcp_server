@@ -2,6 +2,11 @@
 from langchain.tools import tool
 
 from retrieval.retriever import DocumentRetriever
+import json
+from repositories.warranty_repository import WarrantyRepository
+
+warranty_repository = WarrantyRepository()
+
 
 retriever = DocumentRetriever()
 
@@ -37,3 +42,26 @@ def rechercher_documentation(question: str) -> str:
         )
 
     return "\n\n".join(passages)
+
+# Alors ici, nous avons la fonction consulter_garantie qui est super utile pour vérifier les informations de garantie d'un équipement à partir de son numéro de série. Elle renvoie les détails de la garantie si l'équipement est trouvé, ou un message approprié si le numéro de série est invalide ou si aucun équipement n'est trouvé. 
+# C'est comme si tu avais un super assistant qui comprend le sens des mots et qui peut te donner les réponses les plus pertinentes 
+@tool
+def consulter_garantie(numero_serie: str) -> str:
+    """
+    Consulte les informations de garantie d'un équipement
+    à partir de son numéro de série.
+    À utiliser lorsqu'un utilisateur demande si un équipement
+    est encore sous garantie ou souhaite connaître ses conditions.
+    """
+    if not numero_serie or not numero_serie.strip():
+        return "Veuillez fournir un numéro de série valide."
+
+    result = warranty_repository.get_by_serial_number(numero_serie)
+
+    if result is None:
+        return (
+            f"Aucun équipement trouvé pour le numéro de série "
+            f"{numero_serie.strip()}."
+        )
+
+    return json.dumps(result, ensure_ascii=False, indent=2)

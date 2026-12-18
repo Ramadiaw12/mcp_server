@@ -5,8 +5,10 @@ from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
 
 from config.llm import get_chat_model
-from agents.tools import rechercher_documentation
-
+from agents.tools import (
+    rechercher_documentation,
+    consulter_garantie,
+)
 
 memory = InMemorySaver()
 
@@ -20,6 +22,7 @@ def create_savia_agent():
         model=model,
         tools=[
             rechercher_documentation,
+            consulter_garantie,
         ],
         system_prompt="""
         Tu es SAVIA, un assistant intelligent spécialisé
@@ -40,6 +43,11 @@ def create_savia_agent():
         5. N'invente jamais une procédure technique.
         6. Si la documentation est insuffisante, signale-le.
         7. Réponds toujours en français.
+        8. Pour toute demande concernant une garantie, utilise consulter_garantie.
+        9. La consultation d'une garantie doit se faire à partir du numéro de série.
+        10. Ne devine jamais le statut d'une garantie.
+        11. Présente les dates et le statut retournés par l'outil sans les modifier.
+        12. Si aucun équipement n'est trouvé, demande à l'utilisateur de vérifier son numéro de série.
         """,
         checkpointer=memory,
     )
