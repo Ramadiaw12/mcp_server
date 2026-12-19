@@ -6,9 +6,12 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "dotenv>=0.9.9",
+    "duckduckgo-search>=8.1.1",
     "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
     "langchain-ollama>=1.2.0",
     "langchain-openai>=1.8.6",
+    "langchain-tavily>=0.2.18",
     "pgvector>=0.5.1",
     "pillow>=13.0.0",
     "psycopg[binary]>=3.3.10",

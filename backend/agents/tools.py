@@ -1,4 +1,5 @@
-
+# Avec ce fichier, nous avons deux fonctions super utiles pour notre assistant. La première, rechercher_documentation, permet de trouver des informations techniques dans les manuels SAVIA en fonction d'une question posée. Elle renvoie les passages pertinents du meilleur manuel trouvé. 
+# La deuxième fonction, consulter_garantie, vérifie les informations de garantie d'un équipement à partir de son numéro de série et renvoie les détails si l'équipement est trouvé, ou un message approprié si le numéro de série est invalide ou si aucun équipement n'est trouvé. C'est comme avoir un assistant intelligent qui comprend le sens des mots et peut fournir des réponses précises et pertinentes.
 from langchain.tools import tool
 
 from retrieval.retriever import DocumentRetriever
@@ -10,7 +11,7 @@ warranty_repository = WarrantyRepository()
 
 retriever = DocumentRetriever()
 
-
+# Ici , nous avons la fonction rechercher_documentation qui est super utile pour trouver des informations techniques dans les manuels SAVIA en fonction d'une question posée. Elle renvoie les passages pertinents du meilleur manuel trouvé, ce qui est parfait pour les questions de diagnostic, de dépannage, de maintenance et de fonctionnement.
 @tool
 def rechercher_documentation(question: str) -> str:
     """
