@@ -1,15 +1,17 @@
 # backend/agents/basic_agent.py
 # ce fichier contient la fonction create_savia_agent qui construit le premier agent conversationnel SAVIA.
-
+# C'est mon agent 
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
-
 from config.llm import get_chat_model
 from agents.tools import (
     rechercher_documentation,
     consulter_garantie,
 )
+from agents.predefined_tools import get_predefined_tools
 
+
+# 
 memory = InMemorySaver()
 
 # la fonction create_savia_agent construit l'agent SAVIA avec un modèle de langage, des outils pour rechercher la documentation et un système de mémoire pour conserver le contexte des conversations.
@@ -23,6 +25,7 @@ def create_savia_agent():
         tools=[
             rechercher_documentation,
             consulter_garantie,
+            *get_predefined_tools(),
         ],
         system_prompt="""
         Tu es SAVIA, un assistant intelligent spécialisé
@@ -48,6 +51,14 @@ def create_savia_agent():
         10. Ne devine jamais le statut d'une garantie.
         11. Présente les dates et le statut retournés par l'outil sans les modifier.
         12. Si aucun équipement n'est trouvé, demande à l'utilisateur de vérifier son numéro de série.
+        12. Utilise DuckDuckGo ou Tavily lorsque tu as besoin
+        d'informations complémentaires sur le Web.
+        13. Privilégie toujours la documentation technique
+            SAVIA pour les procédures concernant les équipements.
+        14. Ne présente pas une information trouvée sur le Web
+            comme une procédure officiellement validée.
+        15. Distingue clairement les informations issues
+            de la documentation SAVIA et celles issues du Web.
         """,
         checkpointer=memory,
     )
