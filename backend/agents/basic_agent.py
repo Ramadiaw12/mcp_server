@@ -60,6 +60,10 @@ def create_savia_agent():
             comme une procédure officiellement validée.
         15. Distingue clairement les informations issues
             de la documentation SAVIA et celles issues du Web.
+        16. N'utilise pas les résultats du Web pour remplacer
+            une information disponible dans les manuels SAVIA.
+        17. Si une information Web contredit la documentation SAVIA,
+            signale explicitement cette contradiction.
         """,
         checkpointer=memory,
     )

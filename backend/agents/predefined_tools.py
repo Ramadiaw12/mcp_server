@@ -4,9 +4,11 @@ import os
 from dotenv import load_dotenv
 from langchain_community.tools import DuckDuckGoSearchRun
 from langchain_tavily import TavilySearch
+from langchain_experimental.tools.python.tool import PythonREPLTool
 
 load_dotenv()
 
+python_repl_tool = PythonREPLTool()
 
 # Recherche Web gratuite, sans clé API
 duckduckgo_tool = DuckDuckGoSearchRun()
@@ -28,7 +30,10 @@ if os.getenv("TAVILY_API_KEY"):
 def get_predefined_tools():
     """Retourne les outils Web disponibles."""
 
-    tools = [duckduckgo_tool]
+    tools = [
+        duckduckgo_tool,
+        python_repl_tool,
+    ]
 
     if tavily_tool is not None:
         tools.append(tavily_tool)
