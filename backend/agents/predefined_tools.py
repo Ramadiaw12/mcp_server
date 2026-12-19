@@ -8,7 +8,15 @@ from langchain_experimental.tools.python.tool import PythonREPLTool
 
 load_dotenv()
 
-python_repl_tool = PythonREPLTool()
+# ALors là, 
+python_repl_tool = PythonREPLTool(
+    name="python_repl",
+    description=(
+        "Exécute du code Python. "
+        "À utiliser uniquement pour les calculs et traitements "
+        "nécessitant Python."
+    ),
+)
 
 # Recherche Web gratuite, sans clé API
 duckduckgo_tool = DuckDuckGoSearchRun()
