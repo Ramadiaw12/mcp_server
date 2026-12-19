@@ -14,6 +14,9 @@ from langchain.agents.middleware import (
 from langchain_core.messages import AIMessage
 
 from config.llm import get_chat_model
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 # ==========================================================
@@ -42,7 +45,7 @@ def get_last_user_message(messages) -> str:
 
 # ==========================================================
 # 1. DYNAMIC MODEL
-# ==========================================================
+# SAVIA analyse la question et sélectionne un modèle. Un diagnostic complexe peut être envoyé au 9B, tandis qu'une question simple reste sur le 4B.
 
 SIMPLE_MODEL_NAME = os.getenv(
     "OLLAMA_SIMPLE_MODEL",
@@ -96,7 +99,7 @@ def savia_dynamic_model(request, handler):
 
 # ==========================================================
 # 2. DYNAMIC PROMPT
-# ==========================================================
+# Les instructions changent selon le contexte : garantie, diagnostic technique ou assistance générale
 
 @dynamic_prompt
 def savia_dynamic_prompt(request):
@@ -174,7 +177,8 @@ def savia_dynamic_prompt(request):
 
 # ==========================================================
 # 3. TOOL ERROR HANDLING
-# ==========================================================
+# Si un outil échoue, SAVIA reçoit un message compréhensible au lieu d'une exception technique brute. 
+# Ce middleware ne relance pas automatiquement l'outil
 
 def handle_tool_error(exception, request):
     """Transforme les erreurs des outils en messages compréhensibles."""
@@ -200,7 +204,8 @@ tool_error_middleware = ToolErrorMiddleware(
 
 # ==========================================================
 # 4. GUARDRAILS
-# ==========================================================
+# Les règles personnalisées détectent quelques tentatives explicites de prompt injection. 
+# Les deux PIIMiddleware masquent également les adresses e-mail et les numéros de carte bancaire dans les entrées et sorties
 
 PROMPT_INJECTION_PATTERNS = [
     r"ignore toutes les instructions précédentes",
@@ -242,7 +247,7 @@ def savia_guardrails(state: AgentState, runtime):
 
 # ==========================================================
 # 5. PROTECTION DES DONNÉES PERSONNELLES
-# ==========================================================
+# Alors là, 
 
 email_guardrail = PIIMiddleware(
     "email",
@@ -261,7 +266,7 @@ credit_card_guardrail = PIIMiddleware(
 
 # ==========================================================
 # 6. HUMAN IN THE LOOP
-# ==========================================================
+# Si SAVIA veut exécuter du code Python, l'agent s'interrompt pour demander une décision humaine : approuver, modifier ou rejeter l'action.
 
 human_approval = HumanInTheLoopMiddleware(
     interrupt_on={
