@@ -11,13 +11,14 @@ from agents.tools import (
 from agents.predefined_tools import get_predefined_tools
 
 
-# 
+# Memoire conversationnel
 memory = InMemorySaver()
 
 # la fonction create_savia_agent construit l'agent SAVIA avec un modèle de langage, des outils pour rechercher la documentation et un système de mémoire pour conserver le contexte des conversations.
 def create_savia_agent():
     """Construit l'agent SAVIA avec mémoire et outils."""
 
+    # mon model de langage: ollama
     model = get_chat_model()
 
     agent = create_agent(

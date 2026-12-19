@@ -1,4 +1,4 @@
-# Avec ce file, on a créé des fonction pour les recherches web 
+# Avec ce file, on a créé des fonction pour les recherches web . Avec travely or duckduckgo selon l'API:)
 import os
 
 from dotenv import load_dotenv
