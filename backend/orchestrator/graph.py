@@ -15,9 +15,9 @@ from repositories.warranty_repository import WarrantyRepository
 from config.llm import get_chat_model
 
 
-# ==========================================================
+# 
 # INITIALISATION DES COMPOSANTS
-# ==========================================================
+# 
 
 retriever = DocumentRetriever()
 answer_generator = AnswerGenerator()
@@ -36,8 +36,8 @@ memory = InMemorySaver()
 
 # ==========================================================
 # UTILITAIRE
-# ==========================================================
-
+# 
+# Alors là avec la fonction , 
 def extract_content(response) -> str:
     """Récupère proprement le contenu d'une réponse du LLM."""
 
@@ -57,9 +57,9 @@ def extract_content(response) -> str:
     return str(content).strip()
 
 
-# ==========================================================
+# 
 # NODE 1 : CLASSIFICATION
-# ==========================================================
+# 
 
 def classify_node(state: SAVIAState) -> dict:
     """Analyse la demande et identifie sa catégorie."""
@@ -76,9 +76,9 @@ def classify_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # NODE 2 : CONSULTATION DE GARANTIE
-# ==========================================================
+# 
 
 def warranty_node(state: SAVIAState) -> dict:
     """Consulte la garantie à partir du numéro de série."""
@@ -149,9 +149,9 @@ def warranty_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # NODE 3 : RECHERCHE DOCUMENTAIRE
-# ==========================================================
+# 
 
 def retrieve_node(state: SAVIAState) -> dict:
     """Recherche les passages pertinents dans les manuels SAVIA."""
@@ -185,9 +185,9 @@ def retrieve_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # NODE 4 : ÉVALUATION DES RÉSULTATS
-# ==========================================================
+# 
 
 def grade_node(state: SAVIAState) -> dict:
     """Évalue les résultats de la recherche documentaire."""
@@ -213,9 +213,9 @@ def grade_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # NODE 5 : REFORMULATION DE LA QUESTION
-# ==========================================================
+# 
 
 def rewrite_node(state: SAVIAState) -> dict:
     """Reformule la requête avant une nouvelle recherche."""
@@ -234,9 +234,9 @@ def rewrite_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # NODE 6 : GÉNÉRATION DE LA RÉPONSE TECHNIQUE
-# ==========================================================
+# 
 
 def generate_node(state: SAVIAState) -> dict:
     """Génère une réponse à partir des extraits documentaires."""
