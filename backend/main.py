@@ -1,21 +1,28 @@
 # 
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 
+from api.routes.chat import router as chat_router
 
-# APPLICATION FASTAPI
 
 app = FastAPI(
     title="SAVIA API",
     description=(
-        "API de l'assistant intelligent de support après-vente SAVIA. "
-        "Elle permet d'interagir avec les services de diagnostic "
-        "technique et de consultation des garanties."
+        "API de l'assistant intelligent de support après-vente SAVIA."
     ),
     version="1.0.0",
 )
 
-
-# ROUTE PRINCIPALE
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:3000",
+        "http://localhost:5173",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 @app.get("/")
 def root():
@@ -27,11 +34,12 @@ def root():
     }
 
 
-# ROUTE DE SANTÉ
-# Check if the API process is alive
 @app.get("/health")
 def health_check():
     return {
         "status": "ok",
         "service": "SAVIA API",
     }
+
+
+app.include_router(chat_router)
