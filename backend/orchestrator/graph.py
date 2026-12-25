@@ -270,7 +270,7 @@ def generate_node(state: SAVIAState) -> dict:
             "Une vérification manuelle des extraits est nécessaire."
         )
 
-    # Ajouter les références documentaires.
+    # Construire les références documentaires.
     document_name = state.get("best_document")
 
     pages = sorted({
@@ -279,18 +279,28 @@ def generate_node(state: SAVIAState) -> dict:
         if chunk.get("page_number") is not None
     })
 
-    if document_name:
-        sources = ", ".join(str(page) for page in pages)
+    sources = []
 
-        response += (
-            f"\n\nSource documentaire : {document_name}"
-        )
+    if document_name:
+        sources = [
+            f"{document_name} - page {page}"
+            for page in pages
+        ]
+
+    if document_name:
+        page_numbers = ", ".join(str(page) for page in pages)
+
+        response += f"\n\nSource documentaire : {document_name}"
+
+        if page_numbers:
+            response += f", pages : {page_numbers}"
 
         if sources:
             response += f", pages : {sources}"
 
     return {
         "answer": response,
+        "sources": sources,
     }
 
 

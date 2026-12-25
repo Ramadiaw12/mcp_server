@@ -27,3 +27,6 @@ class SAVIAState(TypedDict, total=False):
 
     # Réponse finale
     answer: str
+
+    # Permet de transporter les références documentaires dans le workflow.
+    sources: list[str]
