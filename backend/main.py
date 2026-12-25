@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 
 from api.routes.chat import router as chat_router
+from schemas.response import HealthResponse
 
 
 app = FastAPI(
@@ -34,7 +35,7 @@ def root():
     }
 
 
-@app.get("/health")
+@app.get("/health", response_model=HealthResponse)
 def health_check():
     return {
         "status": "ok",
