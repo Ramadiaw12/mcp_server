@@ -34,7 +34,6 @@ MAX_RETRIES = 1
 memory = InMemorySaver()
 
 
-# ==========================================================
 # UTILITAIRE
 # 
 # Alors là avec la fonction , 
@@ -60,7 +59,7 @@ def extract_content(response) -> str:
 # 
 # NODE 1 : CLASSIFICATION
 # 
-
+# Cela donne au moteur de recherche un contexte supplémentaire lorsqu'il traite une question de suivi
 def classify_node(state: SAVIAState) -> dict:
     """Analyse la demande et identifie sa catégorie."""
 
@@ -68,11 +67,49 @@ def classify_node(state: SAVIAState) -> dict:
 
     classification = classify_request(question)
 
+    history = state.get("conversation_history", [])
+
+    history_text = "\n".join(
+        f"{message['role']}: {message['content']}"
+        for message in history[-8:]
+    )
+
+    prompt = f"""
+    Tu es SAVIA, un assistant de support après-vente.
+
+    HISTORIQUE :
+    {history_text or "Aucun échange précédent."}
+
+    QUESTION ACTUELLE :
+    {state['question']}
+
+    Réponds en français.
+    Utilise l'historique pour comprendre le contexte.
+    Ne prétends jamais avoir consulté une documentation
+    ou une base de données si ce n'est pas le cas.
+    Si une information technique manque, demande une précision.
+    """
+
+    previous_user_questions = [
+        message["content"]
+        for message in history
+        if message.get("role") == "user"
+    ]
+
+    retrieval_query = question
+
+    if previous_user_questions:
+        retrieval_query = (
+            f"Contexte de la demande précédente : "
+            f"{previous_user_questions[-1]}\n"
+            f"Question actuelle : {question}"
+        )
+
     return {
         "category": classification["category"],
         "serial_number": classification["serial_number"],
         "retry_count": 0,
-        "retrieval_query": question,
+        "retrieval_query": retrieval_query,
     }
 
 
@@ -238,6 +275,7 @@ def rewrite_node(state: SAVIAState) -> dict:
 # NODE 6 : GÉNÉRATION DE LA RÉPONSE TECHNIQUE
 # 
 
+
 def generate_node(state: SAVIAState) -> dict:
     """Génère une réponse à partir des extraits documentaires."""
 
@@ -248,7 +286,8 @@ def generate_node(state: SAVIAState) -> dict:
             "answer": (
                 "Je n'ai pas trouvé d'informations suffisantes "
                 "dans la documentation SAVIA."
-            )
+            ),
+            "sources": [],
         }
 
     question = state["question"]
@@ -256,6 +295,7 @@ def generate_node(state: SAVIAState) -> dict:
     response = answer_generator.generate(
         question,
         chunks,
+        history=state.get("conversation_history", []),
     )
 
     if not isinstance(response, str):
@@ -271,38 +311,22 @@ def generate_node(state: SAVIAState) -> dict:
         )
 
     # Construire les références documentaires.
-    document_name = state.get("best_document")
-
-    pages = sorted({
-        chunk["page_number"]
+    sources = sorted({
+        f"{chunk['document_name']} - page {chunk['page_number']}"
         for chunk in chunks
-        if chunk.get("page_number") is not None
+        if chunk.get("document_name") is not None
+        and chunk.get("page_number") is not None
     })
 
-    sources = []
-
-    if document_name:
-        sources = [
-            f"{document_name} - page {page}"
-            for page in pages
-        ]
-
-    if document_name:
-        page_numbers = ", ".join(str(page) for page in pages)
-
-        response += f"\n\nSource documentaire : {document_name}"
-
-        if page_numbers:
-            response += f", pages : {page_numbers}"
-
-        if sources:
-            response += f", pages : {sources}"
+    # Ajouter les sources à la réponse.
+    if sources:
+        response += "\n\nSources documentaires :\n"
+        response += "\n".join(f"- {source}" for source in sources)
 
     return {
         "answer": response,
         "sources": sources,
     }
-
 
 # ==========================================================
 # NODE 7 : DOCUMENTATION INSUFFISANTE
@@ -420,6 +444,7 @@ savia_graph = builder.compile(
 def invoke_savia(
     question: str,
     thread_id: str,
+    history: list[dict[str, str]] | None = None,
 ) -> dict:
     """Exécute le workflow SAVIA pour une conversation donnée."""
 
@@ -438,6 +463,7 @@ def invoke_savia(
     return savia_graph.invoke(
         {
             "question": question.strip(),
+            "conversation_history": history or [],
         },
         config=config,
     )

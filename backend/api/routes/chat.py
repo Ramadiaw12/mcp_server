@@ -63,34 +63,33 @@ def chat(
             db.flush()
             conversation_id = conversation.id
 
-        # 2. Enregistrer la question.
+                # 2. Charger les derniers échanges avant la nouvelle question.
+        previous_messages = message_repository.get_last_messages(
+            conversation_id,
+            limit=8,
+        )
+
+        history = [
+            {
+                "role": message.role,
+                "content": message.content,
+            }
+            for message in previous_messages
+        ]
+
+        # 3. Enregistrer la nouvelle question.
         message_repository.create(
             conversation_id=conversation_id,
             role="user",
             content=request.question,
         )
 
-        # 3. Appeler LangGraph avec le même identifiant.
+        # 4. Appeler LangGraph avec le même identifiant
+        # et le contexte récupéré depuis PostgreSQL.
         result = invoke_savia(
             question=request.question,
             thread_id=str(conversation_id),
-        )
-
-        answer = result.get("answer")
-
-        if not answer or not str(answer).strip():
-            raise RuntimeError(
-                "L'orchestrateur n'a retourné aucune réponse exploitable."
-            )
-
-        sources = result.get("sources") or []
-
-        # 4. Enregistrer la réponse.
-        message_repository.create(
-            conversation_id=conversation_id,
-            role="assistant",
-            content=answer,
-            sources=sources,
+            history=history,
         )
 
         # 5. Valider les changements.

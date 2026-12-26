@@ -48,8 +48,18 @@ const SaviaChat = (() => {
     els.messages.appendChild(s); refreshIcons();
   }
 
-  function reset() { if (busy) return; conversationId = null; welcome(); els.input.focus(); }
+  function reset() {
+    if (busy) return;
 
+    conversationId = null;
+    welcome();
+
+    if (els.onChange) {
+      els.onChange(null);
+    }
+
+    els.input?.focus();
+  }
   async function open(id) {
     if (busy) return;
     busy = true; els.send.disabled = true;
@@ -109,7 +119,6 @@ const SaviaChat = (() => {
     });
     o.input.addEventListener('input', () => { o.input.style.height = 'auto'; o.input.style.height = Math.min(o.input.scrollHeight, 130) + 'px'; });
     o.messages.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) send(b.dataset.q); });
-    o.newChat?.addEventListener('click', reset);
   }
   return { init, send, open, reset };
 })();
