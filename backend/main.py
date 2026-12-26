@@ -4,6 +4,7 @@ from fastapi import FastAPI
 
 from api.routes.chat import router as chat_router
 from schemas.response import HealthResponse
+from api.routes.conversations import router as conversations_router
 
 
 app = FastAPI(
@@ -46,5 +47,6 @@ def health_check():
         "service": "SAVIA API",
     }
 
-
+# Alors là, 
 app.include_router(chat_router)
+app.include_router(conversations_router)
