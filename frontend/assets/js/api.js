@@ -2,7 +2,7 @@
 /* Configuration de l'API FastAPI SAVIA */
 const SAVIA_CONFIG = {
   API_BASE: 'http://localhost:8000',
-  TIMEOUT_MS: 240000,
+  TIMEOUT_MS: 440000,
 
   paths: {
     login: '/api/v1/auth/login',
