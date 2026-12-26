@@ -2,12 +2,10 @@
 
 from uuid import UUID
 
-from sqlalchemy import select
-
+from sqlalchemy import select, update, func
 from sqlalchemy.orm import Session
 
 from models.message import Message
-from sqlalchemy import select, update, func
 from models.conversation import Conversation
 
 
@@ -21,7 +19,7 @@ class MessageRepository:
         role: str,
         content: str,
         sources: list | None = None,
-    ):
+    ) -> Message:
         message = Message(
             conversation_id=conversation_id,
             role=role,
@@ -30,16 +28,20 @@ class MessageRepository:
         )
 
         self.db.add(message)
-        self.db.flush()
+
         self.db.execute(
-        update(Conversation)
-        .where(Conversation.id == conversation_id)
-        .values(updated_at=func.now())
+            update(Conversation)
+            .where(Conversation.id == conversation_id)
+            .values(updated_at=func.now())
         )
 
+        self.db.flush()
         return message
 
-    def list_for_conversation(self, conversation_id: UUID):
+    def list_for_conversation(
+        self,
+        conversation_id: UUID,
+    ) -> list[Message]:
         statement = (
             select(Message)
             .where(Message.conversation_id == conversation_id)
@@ -52,7 +54,7 @@ class MessageRepository:
         self,
         conversation_id: UUID,
         limit: int = 10,
-    ):
+    ) -> list[Message]:
         statement = (
             select(Message)
             .where(Message.conversation_id == conversation_id)
@@ -61,5 +63,4 @@ class MessageRepository:
         )
 
         messages = self.db.execute(statement).scalars().all()
-
         return list(reversed(messages))

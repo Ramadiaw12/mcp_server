@@ -8,7 +8,6 @@ const SaviaChat = (() => {
   ];
   let els = {}, busy = false, conversationId = null;
 
-  const unauthorized = () => location.replace('login.html?need=1');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>');
   const scrollDown = () => { els.messages.scrollTop = els.messages.scrollHeight; };
@@ -63,7 +62,13 @@ const SaviaChat = (() => {
       if (!msgs.length) welcome();
       msgs.forEach(m => m.role === 'user' ? addMsg('user', `<p>${esc(m.text)}</p>`) : addBot({ text: m.text, sources: m.sources }));
     } catch (e) {
-      if (e.status === 401) return unauthorized();
+      if (e.status === 401 || e.status === 403) {
+      els.messages.innerHTML = '';
+      addBot({
+        text: 'Votre session a expiré. Rechargez la page pour reprendre une session.',
+      }, true);
+      return;
+      }
       els.messages.innerHTML = '';
       addBot({ text: e.status === 404 ? 'Cette conversation est introuvable.' : 'Impossible de charger cette conversation.' }, true);
     } finally { busy = false; els.send.disabled = false; }
@@ -86,7 +91,12 @@ const SaviaChat = (() => {
       if (els.onChange) els.onChange(conversationId);
     } catch (err) {
       typing.remove();
-      if (err.status === 401) return unauthorized();
+      if (err.status === 401 || err.status === 403) {
+      addBot({
+        text: 'Votre session a expiré. Rechargez la page pour continuer.',
+      }, true);
+      return;
+      }
       addBot({ text: err instanceof ApiError ? err.message : 'Impossible de joindre SAVIA pour le moment. Réessayez.' }, true);
     } finally { busy = false; els.send.disabled = false; els.input.focus(); }
   }
