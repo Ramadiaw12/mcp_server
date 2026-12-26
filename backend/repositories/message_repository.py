@@ -7,6 +7,8 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from models.message import Message
+from sqlalchemy import select, update, func
+from models.conversation import Conversation
 
 
 class MessageRepository:
@@ -29,6 +31,11 @@ class MessageRepository:
 
         self.db.add(message)
         self.db.flush()
+        self.db.execute(
+        update(Conversation)
+        .where(Conversation.id == conversation_id)
+        .values(updated_at=func.now())
+        )
 
         return message
 
