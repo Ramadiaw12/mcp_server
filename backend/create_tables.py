@@ -1,7 +1,15 @@
 from config.database import Base, engine
 
-# Charger les modèles pour les enregistrer dans Base.metadata
-from models import DocumentChunk, Equipment, Warranty
+# Importer tous les modèles pour les enregistrer dans Base.metadata
+from models import (
+    DocumentChunk,
+    Equipment,
+    Warranty,
+    User,
+    GuestSession,
+    Conversation,
+    Message,
+)
 
 
 def create_tables():
