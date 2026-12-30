@@ -96,7 +96,7 @@ flowchart TD
 | Agents | LangChain (`create_agent`, middlewares) |
 | Orchestration | LangGraph + LangGraph Studio |
 | Protocole d'outils | MCP (FastMCP, `langchain-mcp-adapters`) en streamable-http |
-| Base vectorielle | ChromaDB |
+| Base vectorielle | Pgvector |
 | LLM / embeddings | Au choix : modèle multimodal compatible (OpenAI, Anthropic, Ollama…) |
 | Backend | FastAPI + Uvicorn |
 | Frontend | HTML5 · CSS3 · JavaScript vanilla |
@@ -173,8 +173,8 @@ sav-copilot/
 ### Installation
 
 ```bash
-git clone https://github.com/<votre-compte>/sav-copilot.git
-cd sav-copilot
+https://github.com/Ramadiaw12/mcp_server.git
+cd mcp_server
 
 python -m venv .venv
 source .venv/bin/activate          # Windows : .venv\Scripts\activate
@@ -193,10 +193,12 @@ OPENAI_API_KEY=...
 # Outils de recherche (partie A)
 TAVILY_API_KEY=...
 
-# ChromaDB
-CHROMA_HOST=localhost
-CHROMA_PORT=8001
-CHROMA_COLLECTION=manuals
+# PostgreSQL
+POSTGRES_DB=....
+POSTGRES_USER=....
+POSTGRES_PASSWORD=****
+POSTGRES_HOST=....
+POSTGRES_PORT=...
 
 # MCP
 MCP_SERVER_URL=http://localhost:8000/mcp
@@ -209,8 +211,8 @@ LANGSMITH_API_KEY=...
 ### 1) Ingérer les manuels dans ChromaDB
 
 ```bash
-# Démarre ChromaDB en mode serveur
-docker run -d -p 8001:8000 -v chroma_data:/chroma/chroma chromadb/chroma
+# Démarre PostgreSQL en mode serveur
+
 
 # Parse les PDF (texte + figures) et indexe
 python -m src.ingestion.parse_manuals --input data/manuals
@@ -288,7 +290,7 @@ tools = await client.get_tools()   # -> [rag_multimodal, ...]
 
 1. Importer `n8n/sav_mcp_agent.json`.
 2. Ajouter un nœud **AI Agent** + un nœud **MCP Client Tool**.
-3. Renseigner l'endpoint `http://<hôte>:8000/mcp` avec le transport **HTTP Streamable**.
+3. Renseigner l'endpoint `http://....:8000/mcp` avec le transport **HTTP Streamable**.
 4. L'agent n8n découvre automatiquement les outils du serveur.
 
 ---
@@ -404,7 +406,7 @@ docker compose up --build -d
 
 - **HTTPS** devant l'API et le serveur MCP (reverse proxy Nginx ou Caddy).
 - **Authentification** sur l'endpoint MCP (token / API key) dès qu'il est exposé publiquement.
-- **Volume persistant** pour ChromaDB et sauvegardes planifiées.
+- **Volume persistant** pour PostgreSQL et sauvegardes planifiées.
 - **Secrets** via le gestionnaire de secrets de la plateforme, jamais dans le dépôt.
 - **Observabilité** : LangSmith ou OpenTelemetry pour tracer chaque exécution.
 - **Montée en charge** : serveur MCP en `stateless_http=True` pour scaler horizontalement.
@@ -442,7 +444,7 @@ pytest -q
 - [ ] Évaluation automatique du RAG (fidélité, pertinence des sources)
 - [ ] Reranking des passages et figures
 - [ ] Authentification OAuth sur le serveur MCP
-- [ ] Support multilingue (FR / EN / AR)
+- [ ] Support multilingue (FR / EN)
 - [ ] Tableau de bord de suivi des demandes
 - [ ] Nouveaux agents spécialisés (retours, SAV pièces détachées)
 
@@ -469,6 +471,6 @@ Distribué sous licence **MIT**. Voir le fichier `LICENSE`.
 
 **Si ce projet vous est utile, laissez une ⭐ : cela aide énormément !**
 
-Réalisé avec Python, LangChain, LangGraph, MCP et ChromaDB.
+Réalisé avec Python, LangChain, LangGraph, MCP et PostgreSQL.
 
 </div>
