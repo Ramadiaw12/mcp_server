@@ -57,7 +57,7 @@ flowchart TD
 
     DOC -->|client MCP · streamable-http| MCP[[🔌 Serveur MCP<br/>tool: rag_multimodal]]
     MCP --> RAG[🔎 Agent RAG<br/>passages + figures]
-    RAG <--> CHROMA[(ChromaDB<br/>texte + figures)]
+    RAG <--> pgvector[(pgvector<br/>texte + figures)]
     RAG -->|réponse sourcée| MCP
 
     GAR -->|outil local| TOOL[consulter_garantie]
