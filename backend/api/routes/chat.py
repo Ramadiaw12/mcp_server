@@ -13,7 +13,7 @@ from schemas.request import ChatRequest
 from schemas.response import ChatResponse
 from orchestrator.graph import invoke_savia
 
-
+# 
 logger = logging.getLogger(__name__)
 
 router = APIRouter(
@@ -84,6 +84,7 @@ def chat(
             content=request.question,
         )
 
+        
         # 4. Appeler LangGraph avec le même identifiant
         # et le contexte récupéré depuis PostgreSQL.
         result = invoke_savia(
@@ -92,7 +93,24 @@ def chat(
             history=history,
         )
 
-        # 5. Valider les changements.
+        # 5. Récupérer et valider la réponse.
+        answer = result.get("answer")
+        sources = result.get("sources", [])
+
+        if not answer:
+            raise RuntimeError(
+                "SAVIA n'a pas généré de réponse exploitable."
+            )
+
+        # 6. Enregistrer la réponse de SAVIA.
+        message_repository.create(
+            conversation_id=conversation_id,
+            role="assistant",
+            content=answer,
+            sources=sources,
+        )
+
+        # 7. Valider les changements en base de données.
         db.commit()
 
         return ChatResponse(
@@ -101,6 +119,7 @@ def chat(
             category=result.get("category"),
             sources=sources,
         )
+
 
     except HTTPException:
         db.rollback()
