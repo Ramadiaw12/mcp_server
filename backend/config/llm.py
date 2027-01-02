@@ -10,6 +10,9 @@ def get_chat_model(model_name: str | None = None) -> ChatOllama:
         model=model_name or settings.OLLAMA_CHAT_MODEL,
         base_url=settings.OLLAMA_HOST,
         temperature=0.2,
+        reasoning=False,
+        keep_alive="30m",   # garde le modèle en mémoire 30 minutes
+        num_ctx=8192,
     )
 
 

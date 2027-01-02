@@ -363,23 +363,35 @@ def general_node(state: SAVIAState) -> dict:
         "answer": extract_content(response),
     }
 
+import time
+from functools import wraps
 
+def chrono(node):
+    @wraps(node)
+    def wrapper(state: SAVIAState):
+        print(f"--> début {node.__name__}", flush=True)
+        debut = time.perf_counter()
+        resultat = node(state)
+        duree = time.perf_counter() - debut
+        print(f"<-- fin {node.__name__} : {duree:.1f} s", flush=True)
+        return resultat
+    return wrapper
 # 
 # CONSTRUCTION DU GRAPHE
 # 
-
+#  Alors là, on construit le graphe de workflow pour SAVIA
 builder = StateGraph(SAVIAState)
 
 
-# Enregistrement des nœuds.
-builder.add_node("classify", classify_node)
-builder.add_node("warranty", warranty_node)
-builder.add_node("retrieve", retrieve_node)
-builder.add_node("grade", grade_node)
-builder.add_node("rewrite", rewrite_node)
-builder.add_node("generate", generate_node)
-builder.add_node("insufficient", insufficient_node)
-builder.add_node("general", general_node)
+# Enregistrement des nœuds + chronomètre pour mesurer les performances de chaque nœud
+builder.add_node("classify", chrono(classify_node))
+builder.add_node("warranty", chrono(warranty_node))
+builder.add_node("retrieve", chrono(retrieve_node))
+builder.add_node("grade", chrono(grade_node))
+builder.add_node("rewrite", chrono(rewrite_node))
+builder.add_node("generate", chrono(generate_node))
+builder.add_node("insufficient", chrono(insufficient_node))
+builder.add_node("general", chrono(general_node))
 
 
 # Point d'entrée.
