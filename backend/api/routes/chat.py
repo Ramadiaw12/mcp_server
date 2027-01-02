@@ -21,7 +21,7 @@ router = APIRouter(
     tags=["Chat"],
 )
 
-
+# 
 @router.post("/chat", response_model=ChatResponse)
 def chat(
     request: ChatRequest,
@@ -85,8 +85,7 @@ def chat(
         )
 
         
-        # 4. Appeler LangGraph avec le même identifiant
-        # et le contexte récupéré depuis PostgreSQL.
+        # 4. Appeler LangGraph avec le même identifiant et le contexte récupéré depuis PostgreSQL.
         result = invoke_savia(
             question=request.question,
             thread_id=str(conversation_id),

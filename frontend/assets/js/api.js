@@ -1,8 +1,8 @@
 
 /* Configuration de l'API FastAPI SAVIA */
 const SAVIA_CONFIG = {
-  API_BASE: 'http://localhost:8000',
-  TIMEOUT_MS: 440000,
+  API_BASE: `http://${window.location.hostname}:8000`,
+  TIMEOUT_MS: 600000,
 
   paths: {
     login: '/api/v1/auth/login',
@@ -212,6 +212,12 @@ const SaviaAPI = {
     });
 
     return SAVIA_CONFIG.chatResult(data);
+  },
+  async deleteConversation(id) {
+    await http(
+      SAVIA_CONFIG.paths.conversations + '/' + encodeURIComponent(id),
+      { method: 'DELETE' }
+    );
   },
 
   async listConversations() {

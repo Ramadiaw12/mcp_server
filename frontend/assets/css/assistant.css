@@ -86,13 +86,13 @@ body.chat-body{height:100vh;height:100dvh;display:flex;flex-direction:column;ove
 .hist-head{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 12px;font-family:'Fraunces',Georgia,serif;font-size:17px}
 .hist-new{width:100%;margin-bottom:12px}
 .hist-list{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:4px}
-.hist-item{display:grid;grid-template-columns:18px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px 12px;border-radius:12px;transition:background .2s,color .2s}
-.hist-item svg{width:16px;height:16px;color:var(--muted)}
-.hist-item .t{font-size:13.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hist-item small{grid-column:2;color:var(--muted);font-size:11.5px}
-.hist-item:hover{background:var(--soft)}
-.hist-item.active{background:var(--soft);box-shadow:inset 0 0 0 1px var(--border);color:var(--primary)}
-.hist-item.active svg{color:var(--primary)}
+.hist-item{display:flex;flex-shrink:0;align-items:center;gap:4px;padding-right:6px;border-radius:12px}
+.hist-item:hover,.hist-item.active{background:var(--soft)}
+.hist-item-open{flex:1;min-width:0;text-align:left;padding:10px 12px}
+.hist-item-title{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px;font-weight:500}
+.hist-item-open small{display:block;color:var(--muted);font-size:11.5px}
+.hist-item-delete{width:28px;height:28px;flex-shrink:0;border-radius:8px;color:var(--muted);font-size:18px}
+.hist-item-delete:hover{background:rgba(229,72,77,.12);color:#D6393F}
 .hist-empty{color:var(--muted);font-size:13px;padding:10px 6px}
 .hist-open,.hist-close,.hist-overlay{display:none}
 
@@ -104,4 +104,117 @@ body.chat-body{height:100vh;height:100dvh;display:flex;flex-direction:column;ove
   .hist.open{transform:none}
   .hist-overlay{display:block;position:fixed;inset:0;z-index:65;background:rgba(14,22,33,.45);opacity:0;pointer-events:none;transition:opacity .3s}
   .hist-overlay.show{opacity:1;pointer-events:auto}
+}
+
+
+/* ===== Historique ===== */
+
+/* 1. Une ligne = titre à gauche, bouton × à droite */
+#histList .hist-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 4px;
+  padding: 4px 6px 4px 0;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  transition: background .2s;
+}
+
+#histList .hist-item:hover {
+  background: rgba(58, 105, 150, .08);
+}
+
+#histList .hist-item.active {
+  background: rgba(58, 105, 150, .16);
+  border-color: rgba(58, 105, 150, .3);
+}
+
+/* 2. La zone cliquable prend toute la place disponible */
+#histList .hist-item-open {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;   /* titre au-dessus, date en dessous */
+  align-items: flex-start;
+  gap: 4px;
+  padding: 8px 12px;
+  background: none;
+  border: 0;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* 3. Titre : une seule ligne, coupée par « … » */
+#histList .hist-item-title {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: .95rem;
+  font-weight: 500;
+}
+
+#histList .hist-item-open small {
+  font-size: .75rem;
+  opacity: .6;
+}
+
+/* 4. Le × apparaît au survol */
+#histList .hist-item-delete {
+  flex: 0 0 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0;
+}
+
+#histList .hist-item:hover .hist-item-delete,
+#histList .hist-item:focus-within .hist-item-delete {
+  opacity: .7;
+}
+
+#histList .hist-item-delete:hover {
+  opacity: 1;
+  background: rgba(200, 60, 60, .15);
+  color: #c0392b;
+}
+
+/* Écran tactile : pas de survol, le × reste visible */
+@media (hover: none) {
+  #histList .hist-item-delete { opacity: .7; }
+}
+
+
+/* Forcer un texte d'historique lisible */
+#histList .hist-item-open {
+  display: block !important;
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  text-align: left !important;
+}
+
+#histList .hist-item-title {
+  display: block !important;
+  width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+
+#histList .hist-item-open small {
+  display: block !important;
+  font-size: 12px !important;
 }

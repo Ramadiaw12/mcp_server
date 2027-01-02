@@ -74,21 +74,7 @@ def classify_node(state: SAVIAState) -> dict:
         for message in history[-8:]
     )
 
-    prompt = f"""
-    Tu es SAVIA, un assistant de support après-vente.
 
-    HISTORIQUE :
-    {history_text or "Aucun échange précédent."}
-
-    QUESTION ACTUELLE :
-    {state['question']}
-
-    Réponds en français.
-    Utilise l'historique pour comprendre le contexte.
-    Ne prétends jamais avoir consulté une documentation
-    ou une base de données si ce n'est pas le cas.
-    Si une information technique manque, demande une précision.
-    """
 
     previous_user_questions = [
         message["content"]
@@ -105,11 +91,16 @@ def classify_node(state: SAVIAState) -> dict:
             f"Question actuelle : {question}"
         )
 
-    return {
+        return {
         "category": classification["category"],
         "serial_number": classification["serial_number"],
         "retry_count": 0,
         "retrieval_query": retrieval_query,
+        "answer": "",
+        "sources": [],
+        "retrieved_chunks": [],
+        "best_document": None,
+        "warranty_result": None,
     }
 
 
@@ -346,9 +337,9 @@ def insufficient_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # NODE 8 : DEMANDE GÉNÉRALE
-# ==========================================================
+# 
 
 def general_node(state: SAVIAState) -> dict:
     """Traite les demandes générales qui ne nécessitent pas le RAG."""
@@ -373,9 +364,9 @@ def general_node(state: SAVIAState) -> dict:
     }
 
 
-# ==========================================================
+# 
 # CONSTRUCTION DU GRAPHE
-# ==========================================================
+# 
 
 builder = StateGraph(SAVIAState)
 
@@ -437,9 +428,9 @@ savia_graph = builder.compile(
 )
 
 
-# ==========================================================
+# 
 # FONCTION D'UTILISATION DU GRAPHE
-# ==========================================================
+# 
 
 def invoke_savia(
     question: str,
